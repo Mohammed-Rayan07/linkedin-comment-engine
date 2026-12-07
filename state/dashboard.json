@@ -1,7 +1,265 @@
 {
-"generated_at": "2026-12-06T22:46:56.917406+00:00",
+"generated_at": "2026-12-07T17:16:17.546369+00:00",
 "actions_applied": 277,
 "cards": [
+{
+"id": 470,
+"created_at": "2026-12-07T17:14:53.522889+00:00",
+"acted_at": null,
+"status": "sent",
+"stage": null,
+"chosen_option": null,
+"note": null,
+"lane": "clinics",
+"lane_name": "Clinic & dental owners (UAE, KSA, UK)",
+"intent": "buyer",
+"priority": 6.6,
+"author_name": "Awab Elkhalil",
+"author_headline": "Product & Brand Designer · Print, Motion, Web",
+"author_url": "https://www.linkedin.com/in/awab-adam?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAABM7dPoB3_-7cGuCJV85I2bSqRTx7duJd5U",
+"post_url": "https://www.linkedin.com/posts/awab-adam_dentistry-dentalmarketing-webdesign-activity-7534866805291540480-uwGd",
+"post_text": "About 1 in 6 UK dental practices don't publish a price list online.\n\nThat's from the UK Competition and Markets Authority's interim report on private dentistry, published Nov 26. It's an £8bn market, around 60% of UK patients now pay privately for at least some of their care, and prices at large dental groups rose an estimated 7% a year from 2023 to 2025.\n\nEven inside one town the spread is wide. In Preston, a composite filling is advertised anywhere from £80 to £223.\n\nThe regulator's point is simple: patients can't compare before they book.\n\nI build clinic websites, and I think the price page is one of the most useful pages a clinic can have. A patient who can't find a number rarely calls to ask. They open the next tab.\n\nA price page doesn't have to be a full menu:\n1. \"From\" prices or ranges for the main treatments.\n2. What moves the final number (materials, number of visits, scans).\n3. One line on how the clinic confirms the exact price.\n\nIf you run a clinic: do you show prices on your website, and what made you decide?\n\n#Dentistry #DentalMarketing #WebDesign",
+"posted_at": "2026-12-05T06:30:37.437000+00:00",
+"likes": 1,
+"comments": 1,
+"why": "UK dental price transparency discussion, good angle for patient friction.",
+"best_angle": "field_detail",
+"options": [
+{
+"angle": "sharp_question",
+"text": "That line about opening the next tab is so true. Do you find clinics actually track how many visitors bounce from a blank price page?"
+},
+{
+"angle": "field_detail",
+"text": "When I was calling clinics late at night with severe tooth pain, hiding prices or making it hard to find details meant I just moved to the next tab. Clear pricing stops you losing patients before they even talk to someone."
+},
+{
+"angle": "pushback",
+"text": "Even with a clear price list, a range can still leave people guessing. The drop-off usually happens when they have a quick follow-up question and hit a dead end because nobody answers."
+}
+],
+"my_comment": null
+},
+{
+"id": 469,
+"created_at": "2026-12-07T17:14:19.392900+00:00",
+"acted_at": null,
+"status": "sent",
+"stage": null,
+"chosen_option": null,
+"note": null,
+"lane": "smb_owners",
+"lane_name": "GCC SMB founders & GMs (service businesses)",
+"intent": "buyer",
+"priority": 6.7,
+"author_name": "Muhammed Rafeek",
+"author_headline": "FOUNDER AND CEO OF BEATS MEDICAL EQUIPMENT TRADING LLC",
+"author_url": "https://www.linkedin.com/in/muhammed-rafeek-374526b?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAII-IgBVMDP_KeivVvdzzuD-syWgsmeAs4",
+"post_url": "https://www.linkedin.com/posts/muhammed-rafeek-374526b_medicalequipment-uaehealthcare-dubai-activity-7535030279703433217-u2cY",
+"post_text": "\"The price was the best in the market. Eighteen months later, the machine was a very expensive table\"\n\nIt's a call our service team gets more often than it should.\nA clinic's equipment has stopped working. They bought it from a seller they found on social media. Great price, fast delivery, lots of promises.\nNow they need a spare part.\nThe seller's number no longer answers. The manufacturer says: \"Please contact our authorised distributor in the UAE.\" The authorised distributor has no record of the unit, no warranty registration, and no contract to support it.\nAppointments get cancelled. The saving is gone, and then some.\n\nHere is what buyers don't see when they compare prices:\n• In the UAE, medical devices need marketing authorisation from the Emirates Drug Establishment (EDE) before they can be imported and traded, through a licensed establishment. • Manufacturers give spare parts, training, software and warranty backing to their authorised partners first. That's where their contract and their volume are. • A seller with no licence, no office and no service team can undercut on price because they carry none of these costs. The cost doesn't disappear. It moves to the buyer, later.\n\nBefore you buy, ask 7 questions:\n1.  Is your company licensed to trade medical equipment in the UAE? Can I see the licence?\n2.  Is this exact model registered in the UAE? Please share the registration.\n3.  Are you the authorised distributor? Show me the letter from the manufacturer.\n4.  Who service",
+"posted_at": "2026-12-05T17:20:12.774000+00:00",
+"likes": 5,
+"comments": 0,
+"why": "Medical equipment CEO discussing equipment procurement risks in UAE clinics. Good clinic buyer audience.",
+"best_angle": "field_detail",
+"options": [
+{
+"angle": "sharp_question",
+"text": "That line about the cost moving to the buyer later is so accurate. Do clinics usually catch missing EDE registrations during vendor onboarding, or only when a machine breaks down?"
+},
+{
+"angle": "field_detail",
+"text": "Your questions around local spare parts and service engineers hit the real issue. When I mapped a distributor's workflow serving 50-60 clinics and hospitals, document-gathering for regulatory audits took a full week whenever compliance records were scattered. If a seller can't produce an EDE registration on day one, that paperwork nightmare lands straight on the clinic."
+},
+{
+"angle": "missing_step",
+"text": "Asking for the manufacturer authorization letter is critical, but the gap in most clinics is who actually checks it before finance signs off. If procurement is just comparing line items on a quote sheet, those seven questions get skipped entirely."
+}
+],
+"my_comment": null
+},
+{
+"id": 468,
+"created_at": "2026-12-07T17:12:09.040113+00:00",
+"acted_at": null,
+"status": "sent",
+"stage": null,
+"chosen_option": null,
+"note": null,
+"lane": "smb_owners",
+"lane_name": "GCC SMB founders & GMs (service businesses)",
+"intent": "buyer",
+"priority": 6.9,
+"author_name": "Arslan Javed",
+"author_headline": "Director at Musavir.AI & Aahad.AI",
+"author_url": "https://www.linkedin.com/in/arslan-j?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAXDL7wBlKAQMxdg_U9dH6p4hn0HOLHUSzg",
+"post_url": "https://www.linkedin.com/posts/arslan-j_propsli-aahad-proptech-activity-7535208892746665984-lGfu",
+"post_text": "Meet Propsli's Developer Operating System. One platform runs your real estate company with an AI agent in every department.\n\nReal estate developers run billions through spreadsheets, group chats and guesswork. Each department keeps its own files, numbers and version of the truth. The Developer Operating System brings it all together.\n\n🏗️ Construction: site reports, contractors, materials, quality and safety. A feasibility engine simulates construction scenarios and builds a buying plan for steel and concrete. The steel optimiser resizes each frame member and checks it against design requirements. On a major development, cutting steel use by a few percent can save billions.\n\n📐 Architecture and Design: the latest drawing revisions, site questions, design changes, unit finishes and consultants.\n\n🏢 Inventory: projects, units, rates, payment plans, renders and 3D models in one live catalogue.\n\n🤝 Sales: leads to bookings in one pipeline, with offers, booking forms and receipts made automatically. Calls, WhatsApp and social media lead campaigns feed the pipeline. AI calling agents can pitch selected projects and follow up with every lead.\n\n🧾 Dealer Network: give estate agents and third-party sellers inventory, track their deals and pay their commissions through their own portal.\n\n📣 Marketing: an on-brand content studio built around your logo, colours, projects and prices. It runs posts, ads, broadcasts, events and campaigns from one place.\n\n🔑 After-Sales: instalments, transfers, pos",
+"posted_at": "2026-12-06T05:09:57.442000+00:00",
+"likes": 27,
+"comments": 4,
+"why": "Real estate developer OS with AI agents across departments. Direct peer/competitor building for real estate devs in Dubai.",
+"best_angle": "pushback",
+"options": [
+{
+"angle": "sharp_question",
+"text": "Having agents ask a human before committing changes is smart. Are those approval boundaries enforced in deterministic code or inside the agent prompts?"
+},
+{
+"angle": "field_detail",
+"text": "Having one agent per department sounds clean, but cross-team context gets messy fast. When I built a multi-agent prototype from an ops audit, keeping escalation rules and knowledge bases in config files was what kept human approvals clear. Are your departmental agents sharing a central context layer or running isolated?"
+},
+{
+"angle": "pushback",
+"text": "Running work through spreadsheets and group chats is a massive pain for developers, but the issue is usually adoption at the field level. How do you get site engineers to log structural changes in the system instead of just texting the project supervisor?"
+}
+],
+"my_comment": null
+},
+{
+"id": 467,
+"created_at": "2026-12-07T17:10:51.843540+00:00",
+"acted_at": null,
+"status": "sent",
+"stage": null,
+"chosen_option": null,
+"note": null,
+"lane": "clinics",
+"lane_name": "Clinic & dental owners (UAE, KSA, UK)",
+"intent": "buyer",
+"priority": 6.9,
+"author_name": "Vikas Pandey",
+"author_headline": "CTO @ DentAItinerary | Insightful 🚀 | Entrepreneur on a mission to build, scale & inspire | Sharing what I learn along the way",
+"author_url": "https://www.linkedin.com/in/insightvikas?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAA9DAXgBTmVn7izNIjDW8WdhM-TQZ3D25tc",
+"post_url": "https://www.linkedin.com/posts/insightvikas_patients-aftercare-partner-activity-7535209067393302528-hkwF",
+"post_text": "Travelling to a new country for dental treatment is a big decision.\n\nWhat #patients need most isn't just a good clinic. It's a trusted partner who's with them through the whole journey.\n\nThat's exactly what we're building at DentAItinerary \n\nFrom the moment you land to the moment you take off, we take care of you:\n\n👍 Clear, fixed pricing shared in writing before you travel, so you always know what to expect\n👍 Clinics carefully vetted by an advisory panel of senior dentists\n👍 One named coordinator who looks after you personally, from your very first question\n👍 If your treatment plan ever needs to change, every option in writing and the time to decide comfortably\n👍 Support with your stay, local travel and appointments, so you can focus on your treatment and nothing else\n\nThis is our trust layer. It sits underneath everything we do, so every patient feels safe, informed and looked after in a city they may be visiting for the first time.\n\nAnd we're not stopping at takeoff. #Aftercare is one of our top priorities, and we're working on making sure patients feel just as supported once they're back home.\n\nI'm proud to be building this with Aurbind S.  From day one, our focus has been simple be the #partner patients can trust, at every step.\n\nTo everyone who has trusted us with their smile so far, thank you. You're the reason we keep raising the bar.\n\n#DentalCare #HealthTech #PatientCare #uk #usa",
+"posted_at": "2026-12-06T05:10:39.081000+00:00",
+"likes": 8,
+"comments": 1,
+"why": "Medical tourism platform CTO building patient coordination layers. Good alignment on operational workflows.",
+"best_angle": "missing_step",
+"options": [
+{
+"angle": "sharp_question",
+"text": "Having a single named coordinator makes total sense for overseas patients. How do you handle the handoff when they fly back home for aftercare?"
+},
+{
+"angle": "field_detail",
+"text": "Putting treatment plan changes in writing is where patient trust is won or lost. In a multi-agent prototype I built, keeping all escalation rules and update templates in config meant any process change was just a content swap, not a code rewrite."
+},
+{
+"angle": "missing_step",
+"text": "Aftercare once a patient flies home is usually where cross-border coordination breaks down. Are you partnering with local dentists in the UK for physically checking the work, or keeping all follow-ups virtual through the coordinator?"
+}
+],
+"my_comment": null
+},
+{
+"id": 466,
+"created_at": "2026-12-07T17:08:01.848002+00:00",
+"acted_at": null,
+"status": "sent",
+"stage": null,
+"chosen_option": null,
+"note": null,
+"lane": "realestate",
+"lane_name": "Dubai & GCC real estate brokerage decision makers",
+"intent": "buyer",
+"priority": 7.5,
+"author_name": "Puneet Gupta",
+"author_headline": "Dubai Real Estate Investment Expert | 5+ Years, 300M+ AED Sold | Off-Plan & Prime Property | Building Profitable Portfolios & Lifestyles Globally",
+"author_url": "https://www.linkedin.com/in/puneet-gupta-74277221b?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADd2zKIBMz4QVng1cQz_VHnrE3Tt-q37Wnw",
+"post_url": "https://www.linkedin.com/posts/puneet-gupta-74277221b_dubairealestate-offplan-nri-activity-7535733611874979841-ocpR",
+"post_text": "Most people see Dubai's skyline. I spend my days looking at the one that doesn't exist yet.\n\nEvery master plan model in a sales gallery is a decision waiting to be made, and in off-plan, the decision you make at launch matters more than the one you make at handover.\n\nSince 2021, I've worked with Indian investors and families across India, the UAE, USA, Canada and Singapore. What I've learned:\n\n• The right developer matters more than the right brochure\n• Location and payment plan decide your returns, not just the launch hype\n• Buyers abroad need someone on the ground they can trust\n\nHaving  RERA Broker certification, and I'm focused on helping professionals, including in the UK, invest in Dubai with clarity, not pressure.\n\nIf Dubai is on your 2026–27 plan, let's have a no-obligation conversation.\n📩 Message me here or call +971 56 540 2626\n\n#DubaiRealEstate #OffPlan #NRI #RealEstateInvesting #Dubai",
+"posted_at": "2026-12-07T15:55:00.231000+00:00",
+"likes": 1,
+"comments": 0,
+"why": "Dubai real estate investment expert talking off-plan. Good target, but post lacks specific operational friction.",
+"best_angle": "sharp_question",
+"options": [
+{
+"angle": "sharp_question",
+"text": "Working with investors from Canada to Singapore means enquiries landing at 3 AM Dubai time. How do you handle response times across those time zones?"
+},
+{
+"angle": "field_detail",
+"text": "That Canada-to-Singapore buyer base must create a massive time zone gap. In the speed-to-lead systems I build, an enquiry sitting overnight while Dubai sleeps usually means the buyer reaches out to another broker before morning."
+},
+{
+"angle": "missing_step",
+"text": "Picking the developer over the brochure is spot on, but for overseas buyers, trust usually breaks after the booking. How do you handle regular updates for someone sitting in Singapore or Canada who can't drop by the site?"
+}
+],
+"my_comment": null
+},
+{
+"id": 465,
+"created_at": "2026-12-07T17:07:41.254024+00:00",
+"acted_at": null,
+"status": "sent",
+"stage": null,
+"chosen_option": null,
+"note": null,
+"lane": "realestate",
+"lane_name": "Dubai & GCC real estate brokerage decision makers",
+"intent": "buyer",
+"priority": 8.7,
+"author_name": "Sergei Suvorin",
+"author_headline": "Forward Deployed AI Engineer | LLM agents in production | Python, FastAPI, RAG, evals | Dubai",
+"author_url": "https://www.linkedin.com/in/ssuvorin?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADUXdUABtEcSMFNUZpsG_nDazzYjyP7qhbo",
+"post_url": "https://www.linkedin.com/posts/ssuvorin_a-contract-in-5-minutes-instead-of-30-activity-7535736062804090880-c_dp",
+"post_text": "𝗔 𝗰𝗼𝗻𝘁𝗿𝗮𝗰𝘁 𝗶𝗻 𝟱 𝗺𝗶𝗻𝘂𝘁𝗲𝘀 𝗶𝗻𝘀𝘁𝗲𝗮𝗱 𝗼𝗳 𝟯𝟬\n\nI built an agent for a real estate agency in Dubai. The idea: take the paperwork off the admin. Every deal means passports, Emirates IDs, property documents, powers of attorney, all typed by hand into a contract. About half an hour per document\n\n𝗛𝗼𝘄 𝗶𝘁 𝘄𝗼𝗿𝗸𝘀 𝗻𝗼𝘄\n→ The broker drops photos into Telegram\n→ The model reads the documents and sorts the data into fields\n→ The contract template gets filled in\n\n𝗪𝗵𝗮𝘁 𝗜 𝗱𝗶𝗱𝗻'𝘁 𝗹𝗲𝗮𝘃𝗲 𝘁𝗼 𝘁𝗵𝗲 𝗺𝗼𝗱𝗲𝗹\n• 𝗥𝗮𝘄 𝗽𝗮𝘀𝘀𝗽𝗼𝗿𝘁𝘀. Names and numbers are swapped for labels before sending, and put back when the answer returns\n• 𝗖𝗿𝗼𝘀𝘀-𝗰𝗵𝗲𝗰𝗸𝗶𝗻𝗴. Plain code compares the documents: if the passport says one name and the title deed another, the agent stops and shows where they differ\n• 𝗙𝗶𝗻𝗮𝗹 𝗮𝗽𝗽𝗿𝗼𝘃𝗮𝗹. A human confirms with a separate command. The model can't confirm at all, I blocked that in code\n\nOut of the first 11 documents the model failed to read one. For that case there's a simpler fallback that pulls at least some text\n\n𝗧𝗵𝗲 𝗿𝗲𝘀𝘂𝗹𝘁: 5-7 minutes instead of 30, about $0.20 per document\n\nWhere in your process is a mistake too expensive to leave to a model?",
+"posted_at": "2026-12-07T16:04:44.578000+00:00",
+"likes": 0,
+"comments": 0,
+"why": "Builds contract automation for Dubai real estate. Perfect fit to share determinism and guardrails.",
+"best_angle": "field_detail",
+"options": [
+{
+"angle": "sharp_question",
+"text": "Blocking the model from hitting confirm in code is the right call. For that one failed document out of eleven, what did the simpler fallback do?"
+},
+{
+"angle": "field_detail",
+"text": "That separation between the model and final approval is spot on. In an inventory system I built, I used the same rule: the AI can propose changes, but only deterministic code commits them."
+},
+{
+"angle": "pushback",
+"text": "Brokers dropping photos straight into Telegram is low-friction, but phone snaps are notoriously messy. How did you handle dark or blurry images before passing them to the model?"
+}
+],
+"my_comment": null
+},
+{
+"id": 464,
+"created_at": "2026-12-07T17:02:04.019846+00:00",
+"acted_at": null,
+"status": "sent",
+"stage": null,
+"chosen_option": null,
+"note": null,
+"lane": "realestate",
+"lane_name": "Dubai & GCC real estate brokerage decision makers",
+"intent": "buyer",
+"priority": 10.0,
+"author_name": "Nabeel Khan",
+"author_headline": "Dubai Real Estate Investment Consultant | Off-Plan Property Specialist | Helping International Investors Explore Dubai Property Opportunities | Emaar & Leading Developers",
+"author_url": "https://www.linkedin.com/in/nabeel-khan-54545b67?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAA4ggkUBkUZFeyJQPoASe-k-BxyNmBpj7wA",
+"post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7535733080251273217",
+"post_text": "😎\n​A Reality Check for Anyone Planning to Move to Dubai for a Real Estate Career……\n\nDubai is full of opportunities, but let’s be honest about the other side of the market……\n\nRecruitment companies are actively encouraging people to move to Dubai and join the real estate industry….. That’s their business, and I respect that…..\n\nBut getting someone into a job and helping them build a sustainable career are two very different things….\n\nThe reality is that Dubai’s real estate industry has become extremely competitive….\n\nThere are already thousands of agents in the market struggling to generate genuine leads, find serious buyers and close transactions….\n\nMany existing agents are finding it difficult to secure consistent business, particularly those working entirely on commission…..\n\nSo before booking your flight, ask yourself a few important questions::::::\n\n1️⃣ • Does the company provide genuine, qualified leads❓\n2️⃣ • Is there a basic salary or is it 100% commission❓\n3️⃣ • How much savings do you need to survive for 6–12 months❓\n4️⃣ • What makes this company different from hundreds of others❓\n5️⃣ • Do you understand the actual challenges of the Dubai property market❓\n\nDon’t relocate based only on attractive success stories, luxury offices, high commission promises or recruitment presentations…..\n\nDubai can offer excellent opportunities, but success is not automatic…..\n\nPlease don’t confuse getting a job with getting an opportunity to earn….\n\n​🎩\nMy intention is not to discourage a",
+"posted_at": "2026-12-07T15:52:53.482000+00:00",
+"likes": 2,
+"comments": 0,
+"why": "Directly highlights the core broker pain: struggling to generate genuine leads and wasting them.",
+"best_angle": "pushback",
+"options": [
+{
+"angle": "field_detail",
+"text": "That question on genuine, qualified leads is where most people get caught out. In the speed-to-lead systems I build, the goal is getting a qualified response out in under 10 seconds. If a brokerage pushes leads hours late, even serious buyers move on."
+}
+],
+"my_comment": null
+},
 {
 "id": 463,
 "created_at": "2026-12-06T22:46:56.391460+00:00",
@@ -5919,1138 +6177,6 @@
 "my_comment": null
 },
 {
-"id": 307,
-"created_at": "2026-11-06T20:52:51.138934+00:00",
-"acted_at": null,
-"status": "sent",
-"stage": null,
-"chosen_option": null,
-"note": null,
-"lane": "realestate",
-"lane_name": "Dubai & GCC real estate brokerage decision makers",
-"intent": "buyer",
-"priority": 7.0,
-"author_name": "Fendi Khan",
-"author_headline": "Off-Plan Property Consultant | Branded Residences & Al Marjan Island | International Investors | Ex-Fintech VP | No Fluff. No BS. Just the Market.",
-"author_url": "https://www.linkedin.com/in/asfandyarmunir15?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAjHtBkBqVGjfiEx5RzGjP_kZr4-JOiY5ao",
-"post_url": "https://www.linkedin.com/posts/asfandyarmunir15_realestate-propertyinvestment-rasalkhaimah-activity-7524507142222163969-uGh8",
-"post_text": "I’m about to get hate DMs from half the brokers in the market for saying this, but someone has to do it.\nMost real estate 'gurus' online are selling dreams in areas where developers are simply trying to exit their own inventory. They sell 'community vibes' while investors sit in a 45-minute traffic jam just to grab a coffee.\nIf you want true alpha right now, you look where heavy institutional money is actually moving. Ras Al Khaimah is the quiet giant everyone slept on—until global operators moved in. When you look at branded masterpieces like Art House, Wyndham, or Nasim Al Bahr on Marjan Island, you aren't just buying an apartment. You're hitching a ride on the biggest tourism shift in the UAE.\nFendi Real Talk: no BS, just numbers that make sense.\nCheck out fendirealtalk.com if you’re ready to move like the smart money does.\n#RealEstate #PropertyInvestment #RasAlKhaimah #MarjanIsland #BusinessStrategy",
-"posted_at": "2026-11-06T16:25:01.288000+00:00",
-"likes": 0,
-"comments": 0,
-"why": "Aggressive off-plan broker post about RAK and Marjan Island. High fit buyer, though content is pure marketing hype.",
-"best_angle": "pushback",
-"options": [
-{
-"angle": "sharp_question",
-"text": "Branded residences on Marjan sound like an easy sell, but how fast do those international investor enquiries actually get a response when they land at night?"
-},
-{
-"angle": "make_concrete",
-"text": "Calling out the location hype is fair, but institutional money or not, if the first response to an offshore enquiry takes over ten minutes, the lead is already cold."
-},
-{
-"angle": "pushback",
-"text": "I would push back on blaming just the gurus. Most buyers aren't missing out because of the location, they're walking away because nobody answered their WhatsApp inquiry until Monday."
-}
-],
-"my_comment": null
-},
-{
-"id": 306,
-"created_at": "2026-11-06T20:52:28.176268+00:00",
-"acted_at": null,
-"status": "sent",
-"stage": null,
-"chosen_option": null,
-"note": null,
-"lane": "clinics",
-"lane_name": "Clinic & dental owners (UAE, KSA, UK)",
-"intent": "buyer",
-"priority": 7.0,
-"author_name": "Nirina RASOLO",
-"author_headline": "Senior Strategic Investment & International Business Advisor | M&A & Business Acquisitions | Private Investors & Off-Market Real Estate | Cross-Border Transactions",
-"author_url": "https://www.linkedin.com/in/nirina-rasolo?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAyGnuYBdzd_A0ic15f04gOCQ2Av6HLcjT4",
-"post_url": "https://www.linkedin.com/posts/nirina-rasolo_exclusivemandate-healthcareinvestment-dubaibusinessforsale-activity-7524071120925552640-eYtb",
-"post_text": "EXCLUSIVE ACQUISITION OPPORTUNITY\nLUXURY POLYCLINIC | JUMEIRAH, DUBAI\nAsking Price: AED 7,345,000\n\nWe hold the exclusive mandate for this luxury polyclinic.\nAcquire an established premium healthcare business on Al Wasl Road, Jumeirah 3, combining luxury interiors, advanced medical equipment and an existing patient base.\n\nInvestment highlights:\n\n• Fully operational with an experienced multilingual medical team\n• Aesthetics, dentistry, women’s health, wellness and diagnostics\n• Advanced technologies including Morpheus8, BBL HERO, Ultherapy Prime, Hydrafacial and Icoone\n• Equipped consultation and treatment rooms\n• Established premium brand and digital presence\n• Multiple revenue streams, with opportunities to expand services and patient acquisition\n\nAn attractive opportunity for healthcare groups, clinic operators and investors seeking an established presence in a prestigious Dubai location.\n\nContact me today for a confidential discussion and to arrange a private viewing. Financial and operational information available to qualified buyers following NDA.\n\n📲 WhatsApp: +971 58 159 9190\n\n#ExclusiveMandate #HealthcareInvestment #DubaiBusinessForSale #PolyclinicForSale #Jumeirah #BusinessAcquisition",
-"posted_at": "2026-11-05T11:32:25.710000+00:00",
-"likes": 0,
-"comments": 0,
-"why": "Broker selling a luxury polyclinic in Jumeirah. High buyer audience density (clinic investors/buyers).",
-"best_angle": "sharp_question",
-"options": [
-{
-"angle": "sharp_question",
-"text": "Al Wasl Road location and Morpheus8 gear make for a strong listing. When buyers look at the operational data, do the enquiry response times get included?"
-},
-{
-"angle": "field_detail",
-"text": "Listing the equipment and brand presence is clean. In clinic workflows I've mapped, the real test during a handover is whether patient enquiries are tracked in a system or just living in someone's WhatsApp."
-},
-{
-"angle": "missing_step",
-"text": "Equipment list looks solid. One thing buyers often miss in acquisitions is how patient bookings hold up when the front desk team transitions."
-}
-],
-"my_comment": null
-},
-{
-"id": 305,
-"created_at": "2026-11-06T20:52:11.853842+00:00",
-"acted_at": null,
-"status": "sent",
-"stage": null,
-"chosen_option": null,
-"note": null,
-"lane": "realestate",
-"lane_name": "Dubai & GCC real estate brokerage decision makers",
-"intent": "buyer",
-"priority": 7.2,
-"author_name": "Mohamed Hamdy Omar",
-"author_headline": "Founder & CEO at G.WORLD & BabyPreneur| Business Mentor | Entrepreneurial Ecosystem Catalyst | Author| Business Intelligence | Business development | Venture Builder",
-"author_url": "https://www.linkedin.com/in/mhamdy000?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAABHcmJsBPRtPcnS_YNbbDzzgFvLd0OTqDLA",
-"post_url": "https://www.linkedin.com/posts/mhamdy000_real-estate-is-entering-a-new-era-of-ai-driven-activity-7524408548903186433-813Z",
-"post_text": "Real Estate Is Entering a New Era of AI-Driven Transformation!\n\nCongratulations to Leadrat Real Estate CRM - Dubai | India on expanding its presence in Abu Dhabi. This move reflects the growing opportunities in the UAE and wider GCC real estate markets.\n\nThe real estate sector is one of the industries with significant potential for AI adoption. Beyond traditional property listings and CRM systems, AI can transform the entire real estate value chain.\n\nImagine AI-powered solutions that can:\n- Predict market trends: Analyse property prices, supply and demand, investment patterns, and emerging opportunities.\n- Generate and qualify leads: Identify potential buyers and investors, assess their preferences, and recommend the most relevant properties.\n- Enhance customer experience: Use AI assistants to handle enquiries, provide property recommendations, and support customers around the clock.\n-Optimize sales performance: Predict conversion probabilities, automate follow-ups, and help brokers prioritize high-potential opportunities.\n- Support investment decisions: Analyse rental yields, property valuations, market performance, and investment risks.\n- Improve operations: Automate documentation, reporting, and other repetitive processes.\n\nThe next generation of real estate platforms will go far beyond managing customer relationships. They will combine CRM, Big Data, Predictive Analytics, and Generative AI to become intelligent decision-support systems for developers, brokers, investors, ",
-"posted_at": "2026-11-06T09:53:14.809000+00:00",
-"likes": 2,
-"comments": 0,
-"why": "CRM vendor praising Leadrat expansion in UAE. Perfect opening to push speed-to-lead and lead-waste math.",
-"best_angle": "pushback",
-"options": [
-{
-"angle": "sharp_question",
-"text": "Qualifying leads automatically is a nice upgrade, but how fast do they actually get a response when a major project drops at midnight?"
-},
-{
-"angle": "make_concrete",
-"text": "Predicting conversion probabilities sounds advanced, but the real drop-off is usually whether a broker calls back before the lead messages three other agencies."
-},
-{
-"angle": "pushback",
-"text": "Focusing on predictive analytics and big data skips the actual bottleneck. Most brokerages aren't losing sales because of market forecasts; they lose them because inbound enquiries sit in WhatsApp unassigned."
-}
-],
-"my_comment": null
-},
-{
-"id": 304,
-"created_at": "2026-11-06T20:52:03.743509+00:00",
-"acted_at": null,
-"status": "sent",
-"stage": null,
-"chosen_option": null,
-"note": null,
-"lane": "realestate",
-"lane_name": "Dubai & GCC real estate brokerage decision makers",
-"intent": "buyer",
-"priority": 7.2,
-"author_name": "Rab’s Real Estate",
-"author_headline": "Marking The Way To What’s Worth Owning Dubai Luxury Villas Penthouses & Waterfront Homes | ORN 65106 | Media Permit 184137 Enquiries 📞 +971 545420007",
-"author_url": "https://www.linkedin.com/in/rab%E2%80%99s-real-estate-024b47371?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAFwvB1wBlr2T523jpIbDJgwMrM-t1-5xFkk",
-"post_url": "https://www.linkedin.com/posts/rab%E2%80%99s-real-estate-024b47371_amaliisland-dubailuxuryrealestate-waterfrontliving-activity-7524536678489690112-6BEI",
-"post_text": "An island address. A different way of life.\n\nMy recent visit to Amali Island offered a closer look at Dubai’s luxury waterfront villa market—and the considerations behind choosing an island home.\n\nFor families and international buyers, the decision goes beyond architecture and sea views. Access, privacy, space for entertaining, handover timelines and purchase terms all shape whether a property fits their plans.\n\nAt Waymark Real Estate, we begin with those priorities, helping clients assess Dubai luxury homes for personal use, a second residence or long-term ownership.\n\nFor current availability, floor plans and a private consultation, message me directly or email rab@waymarkuae.com.\n\nWAYMARK | Marking the way to what’s worth owning.\n\nPermit: 184137\n\n#AmaliIsland #DubaiLuxuryRealEstate #WaterfrontLiving #WaymarkRealEstate",
-"posted_at": "2026-11-06T18:22:23.283000+00:00",
-"likes": 0,
-"comments": 0,
-"why": "Dubai luxury brokerage promoting island villas and buyer qualification considerations.",
-"best_angle": "sharp_question",
-"options": [
-{
-"angle": "sharp_question",
-"text": "When a new island project drops, how quickly do those inbound enquiries actually get a callback?"
-},
-{
-"angle": "make_concrete",
-"text": "For high-ticket waterfront properties, the first few minutes after an enquiry lands usually decide whether a private consultation gets booked or missed."
-},
-{
-"angle": "pushback",
-"text": "Access and handover timelines are top of mind for buyers, but the real gap is usually how fast someone gets a callback before they move on to the next agency."
-}
-],
-"my_comment": null
-},
-{
-"id": 303,
-"created_at": "2026-11-06T20:51:54.707137+00:00",
-"acted_at": null,
-"status": "sent",
-"stage": null,
-"chosen_option": null,
-"note": null,
-"lane": "smb_owners",
-"lane_name": "GCC SMB founders & GMs (service businesses)",
-"intent": "buyer",
-"priority": 7.2,
-"author_name": "Rami R.",
-"author_headline": "Business Consultant | Automation & Integration Specialist",
-"author_url": "https://www.linkedin.com/in/rami-r-62292259?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAxqrvoBx19BbfLWauHSEKyUPSuzs6dI7HI",
-"post_url": "https://www.linkedin.com/posts/activity-7524101437946232832-VUtf",
-"post_text": "I'm hiring a Customer Support Executive for a growing Dubai based service group, and your profile looks like a good fit.\nThe role covers customer calls, WhatsApp and email, bookings in the CRM, follow ups and daily coordination with field teams. We're looking for someone fluent in English and Hindi (Telugu a big plus), with 1 to 3 years in customer service, ideally in the UAE. Full time, office based in Dubai, with visa and medical.\nIf you're open to it, send your CV and a quick note on your languages to info@legacygroup.me and I'll share the full details.",
-"posted_at": "2026-11-05T13:32:53.851000+00:00",
-"likes": 1,
-"comments": 0,
-"why": "Hiring for customer support handling calls, WhatsApp and CRM. Direct lead-waste pain.",
-"best_angle": "field_detail",
-"options": [
-{
-"angle": "sharp_question",
-"text": "Juggling calls, WhatsApp, and CRM bookings all at once is a heavy load for one person. Do you split those by shift or have them run everything?"
-},
-{
-"angle": "field_detail",
-"text": "Covering phone calls and WhatsApp while keeping the CRM updated in real time usually breaks the second volume spikes. When I look at that mix, tracking down field teams is where things usually slip."
-},
-{
-"angle": "pushback",
-"text": "Finding someone fluent in English, Hindi, and Telugu who also handles CRM entries and field coordination is a tough spec for one desk. Curious if you have split the chat and call queues or kept them together."
-}
-],
-"my_comment": null
-},
-{
-"id": 302,
-"created_at": "2026-11-06T20:51:46.944388+00:00",
-"acted_at": null,
-"status": "sent",
-"stage": null,
-"chosen_option": null,
-"note": null,
-"lane": "smb_owners",
-"lane_name": "GCC SMB founders & GMs (service businesses)",
-"intent": "buyer",
-"priority": 7.2,
-"author_name": "Abdulaziz Altukhais",
-"author_headline": "Transformational Managing Director | Product & Commercialization Strategist | B2B, FinTech, Health & Public Sectors | Market Expansion | Digital Transformation | ROI & Revenue Growth | Stakeholder Engagement",
-"author_url": "https://www.linkedin.com/in/abdulaziz-altukhais-216b3032?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAbuGDIBlZCz_85kr-OEnbi6TyG_6iSqn_M",
-"post_url": "https://www.linkedin.com/posts/abdulaziz-altukhais-216b3032_customers-products-commercial-activity-7524444201628045312-gkEZ",
-"post_text": "When we think about business growth, we often focus on acquiring new #customers, entering new markets, or launching new #products.\n\nBut how much #commercial value are we overlooking within our existing business relationships?\n\nThe Public Investment Fund's recent launch of Tawrid offers an interesting example of how digital ecosystems can unlock new opportunities. https://lnkd.in/dRUHHmed\n\nBy connecting #buyers, suppliers, and financial institutions, the platform aims to improve access to #financing, strengthen #liquidity, and support the growth of Saudi businesses.\n\nInstead of creating value independently, organizations can create greater opportunities by connecting existing #capabilities.\n\nFor business leaders, there are 3 opportunities worth exploring:\n\n1) Expand existing relationships: Identify complementary services that create additional #value for customers and partners.\n2) Build connected solutions: Bring together capabilities that solve broader customer challenges.\n3) Measure partnership performance: Look beyond signed #agreements to #revenue contribution, customer acquisition, and long-term commercial value.\n\nAs Saudi Arabia continues developing its digital economy, strategic #partnerships will play an increasingly important role in business expansion.\n\nSometimes, the next growth opportunity isn't about building something new. It's about connecting what already exists.\n\nSource: #businessgrowth #strategicpartnerships #digitalecosystems #commercialstrategy #saudivision",
-"posted_at": "2026-11-06T12:14:55.081000+00:00",
-"likes": 1,
-"comments": 0,
-"why": "Transformational MD discussing commercial value and digital ecosystems in Saudi Arabia.",
-"best_angle": "field_detail",
-"options": [
-{
-"angle": "missing_step",
-"text": "Connecting existing capabilities sounds great, but the actual bottleneck is usually that the data lives in unlinked spreadsheets and group chats. How do you bridge that gap before plugging in a broader ecosystem?"
-},
-{
-"angle": "field_detail",
-"text": "In a multi-agent prototype I built from an audit of a large distributor, the friction in connecting buyers and suppliers was never just the agreement. It was matching 3,000 invoices a month by hand against POs."
-},
-{
-"angle": "pushback",
-"text": "I would push back slightly on connecting what already exists. Most existing systems cannot talk to each other cleanly without custom code or manual glue work in the middle."
-}
-],
-"my_comment": null
-},
-{
-"id": 301,
-"created_at": "2026-11-06T20:51:33.460264+00:00",
-"acted_at": null,
-"status": "sent",
-"stage": null,
-"chosen_option": null,
-"note": null,
-"lane": "realestate",
-"lane_name": "Dubai & GCC real estate brokerage decision makers",
-"intent": "buyer",
-"priority": 7.3,
-"author_name": "Mohammed Riyas",
-"author_headline": "Real Estate Advisor | Triad Real Estate | Dubai Property Market Specialist",
-"author_url": "https://www.linkedin.com/in/mohammed-riyas-b86994135?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAACESNpYBThza6r9rF30tod09SdSPB3nEHsI",
-"post_url": "https://www.linkedin.com/posts/mohammed-riyas-b86994135_uae-dubairealestate-propertyinvestment-activity-7524543021778890753-DRxD",
-"post_text": "🇦🇪 UAE ECONOMY & REAL ESTATE: IS DUBAI STILL A SMART PLACE TO INVEST?\n\nThe UAE is becoming more than a business destination. It is becoming a place where people build businesses, establish their families, and invest for the future.\n\nBut as a real estate professional, I believe investors should look beyond headlines and ask one important question:\n\nWhere is the real opportunity in the UAE property market today?\n\n📊 Let's look at the numbers.\n\nDubai's residential property market recorded approximately 13% annual price growth in 2025, according to Cushman & Wakefield Core.\n\nBut what makes this interesting is the difference between property types:\n\n🏢 Apartments: Approximately 12% annual price growth\n🏡 Villas & Townhouses: Approximately 15% annual price growth\n\nSource: Cushman & Wakefield Core, Dubai Residential Market Update 2025.\n\nThis comparison highlights an important investment lesson:\n\nNot every property performs the same way, even within the same city.\n\nLocation, property type, supply, connectivity, community infrastructure, and buyer demand can all influence appreciation.\n\n📈 What about Dubai's market growth?\n\nDubai's residential property prices increased:\n\n• 22% in 2023\n• 18% in 2024\n• 13% in 2025\n\nThe market continued to grow, but the rate of appreciation moderated.\n\nThis is why I believe investors should focus on more than just the previous year's growth.\n\nThe better questions are:\n\n✔ Is the location supported by real infrastructure development?\n✔ Is there genuine demand ",
-"posted_at": "2026-11-06T18:47:35.641000+00:00",
-"likes": 0,
-"comments": 0,
-"why": "Dubai real estate advisor breaking down market appreciation and buyer fundamentals.",
-"best_angle": "pushback",
-"options": [
-{
-"angle": "sharp_question",
-"text": "The 13% growth slowing down from 22% in 2023 is a great reality check. Are you seeing end-users actually holding out for better payment plans now?"
-},
-{
-"angle": "pushback",
-"text": "I would push back slightly on treating apartments and townhouses as a single market. The 2025 appreciation split between 12% and 15% tells you buyers are prioritizing space over everything else."
-}
-],
-"my_comment": null
-},
-{
-"id": 300,
-"created_at": "2026-11-06T20:51:18.617286+00:00",
-"acted_at": null,
-"status": "sent",
-"stage": null,
-"chosen_option": null,
-"note": null,
-"lane": "clinics",
-"lane_name": "Clinic & dental owners (UAE, KSA, UK)",
-"intent": "buyer",
-"priority": 7.3,
-"author_name": "shaji shamsudeen",
-"author_headline": "Healthcare Consultant with thorough knowledge on DHA &MOH regulations, Events, CME and Govt processes",
-"author_url": "https://www.linkedin.com/in/shaji-shamsudeen-a4b9091a?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAQMzpsB-365lLEiq3KCizUfpSRUzxVcqSw",
-"post_url": "https://www.linkedin.com/posts/shaji-shamsudeen-a4b9091a_aaminahmanagementconsultancy-amenddentalcentre-activity-7524086415564042240-Fng2",
-"post_text": "Project Delivered | Amend Dental Centre, Dubai\n\nWe are pleased to announce the successful completion of the Amend Dental Centre project in Al Qusais, Dubai. On 4 November 2026, the clinic cleared its final DHA inspection and was issued its licence on the same day.\n\nAmend Dental Centre is an established dental group with clinics in Calicut, Kannur, Thalassery, Nadapuram and Kottakkal, recognised for microscopic endodontics, implantology and in-house clear aligners. The Dubai clinic marks the group's first expansion into the UAE.\n\nAaminah Management Consultancy supported the project from planning to licensing:\n\n• Facility licensing and regulatory approvals\n• Design review and fit-out coordination\n• Doctor and staff licensing\n• Policies, procedures and compliance\n• Mock inspection\n• Final inspection coordination\n\nA same-day licence is the result of disciplined preparation. Our comprehensive mock inspection identified and resolved every gap in advance, so the clinic was fully ready when the inspectors arrived.\n\nWe extend our sincere thanks to the Amend leadership for their trust and partnership, and our congratulations to the entire team on this milestone. We look forward to supporting their continued growth in the region.\n\nFor healthcare facility setup, licensing and compliance support for clinics, dental centres and pharmacies in the UAE:\n📞 050 784 1786 | 052 460 2640\n🌐 www.aaminahmc.com\n\n#AaminahManagementConsultancy #AmendDentalCentre #HealthcareUAE #DubaiHealthcare #DHA #Cli",
-"posted_at": "2026-11-05T12:33:12.236000+00:00",
-"likes": 1,
-"comments": 0,
-"why": "Healthcare licensing consultant celebrating a new dental clinic launch in Dubai. High audience fit for expansion-minded clinic owners.",
-"best_angle": "field_detail",
-"options": [
-{
-"angle": "sharp_question",
-"text": "Clearing the DHA inspection same day is no small feat. Once the doors open in Al Qusais, how are you handling after-hours patient enquiries?"
-},
-{
-"angle": "field_detail",
-"text": "That mock inspection prep is the part most clinics underestimate. Getting the paperwork clean for the DHA is one thing, but making sure the front desk doesn't miss the first wave of patient calls on day one is where the real pressure starts."
-},
-{
-"angle": "pushback",
-"text": "Expanding an established group from Kerala to Dubai is a massive jump in patient volume. Are you keeping the same manual booking setup from the home clinics or automating the intake for the new branch?"
-}
-],
-"my_comment": null
-},
-{
-"id": 299,
-"created_at": "2026-11-06T20:50:53.569784+00:00",
-"acted_at": null,
-"status": "sent",
-"stage": null,
-"chosen_option": null,
-"note": null,
-"lane": "realestate",
-"lane_name": "Dubai & GCC real estate brokerage decision makers",
-"intent": "buyer",
-"priority": 7.4,
-"author_name": "Osman Gümüş",
-"author_headline": "Dubai Off-Plan Property Advisor for Turkish & International Investors | Türkçe • English • Русский | 11 Yrs Hilton",
-"author_url": "https://www.linkedin.com/in/gumusosman?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAbfApUBisik4YrftakkRariI619debNR1A",
-"post_url": "https://www.linkedin.com/posts/gumusosman_dubai-dubairealestate-offplan-activity-7524564253102759936-txEl",
-"post_text": "I've been quiet on LinkedIn, so here's a proper introduction.\n\nI'm Osman, a Real Estate Advisor at Stage Properties in Dubai. For the past 2+ years, I've been helping Turkish and international investors buy property across the UAE, mainly off-plan, plus secondary sales and rentals.\n\nThe question I hear most often: \"Where do I even start?\"\n\nDozens of developers, hundreds of projects, payment plans that all look attractive on paper. It's easy to choose based on an Instagram ad rather than facts.\n\nMy job is to make that simpler:\n\n→ Shortlist projects that actually fit your budget and goals\n\n→ Explain payment plans, fees and handover clearly\n\n→ Stay with you after the purchase, from handover to leasing\n\nI'll be sharing practical insights here about the Dubai market, off-plan buying and what investors should watch out for.\n\nIf you're considering Dubai, or just curious, feel free to message me.\n\n#Dubai #DubaiRealEstate #OffPlan #PropertyInvestment #UAE",
-"posted_at": "2026-11-06T20:11:57.583000+00:00",
-"likes": 0,
-"comments": 0,
-"why": "Dubai property advisor talking about off-plan leads and customer overwhelm.",
-"best_angle": "sharp_question",
-"options": [
-{
-"angle": "sharp_question",
-"text": "Welcome back to LinkedIn, Osman. When buyers reach out after seeing an Instagram ad, what's usually the first detail they want to know about the payment plan?"
-},
-{
-"angle": "make_concrete",
-"text": "Choosing based on an Instagram ad is easy when every payment plan looks attractive on paper. How do you get investors to slow down and look at the actual facts first?"
-},
-{
-"angle": "pushback",
-"text": "Honestly, filtering out the noise from hundreds of projects sounds tough. Do buyers actually stick to your shortlist, or do they keep getting pulled back by flashy ads?"
-}
-],
-"my_comment": null
-},
-{
-"id": 298,
-"created_at": "2026-11-06T20:50:22.056727+00:00",
-"acted_at": null,
-"status": "sent",
-"stage": null,
-"chosen_option": null,
-"note": null,
-"lane": "clinics",
-"lane_name": "Clinic & dental owners (UAE, KSA, UK)",
-"intent": "buyer",
-"priority": 8.5,
-"author_name": "Sajid Ali",
-"author_headline": "Strategic Partnership Manager at Bit Tech Solutions. I help businesses find the right tech team for AI, software and cloud work.",
-"author_url": "https://www.linkedin.com/in/sajid-ali-28b569428?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAGxLIEsBg26CTeYh4Od88GWClubIUjcT5IQ",
-"post_url": "https://www.linkedin.com/posts/sajid-ali-28b569428_aireceptionist-saudiarabia-clinicmanagement-activity-7524539657976619008-0bVO",
-"post_text": "A patient in Riyadh calls your clinic and speaks Arabic.\n\nIf no one at your front desk speaks Arabic. A lot of those patients will just call the next clinic. So we built an AI receptionist that speaks Arabic.\n\nIt answers in a Saudi, Emirati or Egyptian accent. It books the appointment or takes a message. Day or night.\n\nYour staff don’t need to read Arabic. After each call they get a short English summary of who called, what they wanted and what was agreed. The full Arabic transcript is saved too.\n\nIf Arabic calls come in and no one is free to answer, you can hear a real one. The link is in the first comment.\n#AIReceptionist #SaudiArabia #ClinicManagement",
-"posted_at": "2026-11-06T18:34:13.648000+00:00",
-"likes": 0,
-"comments": 1,
-"why": "Direct competitor building clinic AI voice agents for Arabic calls; ideal for sharp differentiation.",
-"best_angle": "pushback",
-"options": [
-{
-"angle": "sharp_question",
-"text": "The accent-switching is smooth, but how does it handle when speech-to-text mangles a patient's name over the phone line?"
-},
-{
-"angle": "field_detail",
-"text": "Getting an English summary after an Arabic call is clean for clinic staff who don't read Arabic. How are you handling it when callers switch mid-sentence between English terms and Arabic?"
-},
-{
-"angle": "pushback",
-"text": "Focusing only on the language misses the actual drop-off window. When I called clinics late at night in Riyadh, 3 out of 5 didn't answer at all, language aside."
-}
-],
-"my_comment": null
-},
-{
-"id": 297,
-"created_at": "2026-11-06T20:50:14.304504+00:00",
-"acted_at": null,
-"status": "sent",
-"stage": null,
-"chosen_option": null,
-"note": null,
-"lane": "clinics",
-"lane_name": "Clinic & dental owners (UAE, KSA, UK)",
-"intent": "buyer",
-"priority": 8.7,
-"author_name": "Dr Jimmey Palahey",
-"author_headline": "Founder and Clinical Director of the Treeline Dental Group | UK Dentist of the year 2020 | Director at the Association of Dental Groups | NHS Dental Practice Advisor",
-"author_url": "https://www.linkedin.com/in/dr-jimmey-palahey-1163bb237?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADr4WeIBKPrrtR1THU1ulowOGwdn1vW8j2s",
-"post_url": "https://www.linkedin.com/posts/dr-jimmey-palahey-1163bb237_dentistry-dentolegal-dentalleadership-activity-7524537748335009792-slgr",
-"post_text": "A nostalgic and hugely informative day at the historic Royal College of Physicians in memory of the late, great Kevin Lewis. 🏛️\n\n​There is no better way to honour Kevin’s immense legacy than by debating the future of dental ethics and risk, made all the more special by the insightful and moving contributions from the exceptional speakers. \n\n​A particular highlight was exploring the emerging impact of AI in the medico-legal space with Raj Rattan MBE, alongside timely discussions on complex, elective care as our profession hurtles towards meeting patient demands for perfection. 🤖⚖️\n\n​Plenty of food for thought to take back to the clinics. Thank you to everyone who made the day such a fitting tribute to a true legend of UK dentistry. 👏\n\n​#dentistry #DentoLegal #DentalLeadership #treelinedental #RoyalCollegeOfPhysicians #FutureOfDentistry\n\nMartin Kelleher Nicholas Lewis Len D'Cruz Eddie Crouch",
-"posted_at": "2026-11-06T18:26:38.354000+00:00",
-"likes": 1,
-"comments": 0,
-"why": "UK dental group director discussing medico-legal AI; fits Raynix clinic target and reliability angle.",
-"best_angle": "field_detail",
-"options": [
-{
-"angle": "sharp_question",
-"text": "Meeting that demand for perfection without crossing into medico-legal risk sounds like the hardest part. Did Raj Rattan's session lean more toward where AI can safely assist, or where it has to stay out completely?"
-},
-{
-"angle": "field_detail",
-"text": "In a voice agent I built, we kept the rules in tested TypeScript rather than prompts so the model could phrase things freely without crossing compliance lines. Is the medico-legal side moving toward letting AI handle more of that direct patient communication?"
-},
-{
-"angle": "pushback",
-"text": "Honestly, the pressure for perfection from patients is brutal on front desks. Bringing AI into medico-legal and risk sounds great until an edge case drops and nobody knows whether the model or the clinician owns the call."
-}
-],
-"my_comment": null
-},
-{
-"id": 296,
-"created_at": "2026-11-06T20:49:14.319684+00:00",
-"acted_at": null,
-"status": "sent",
-"stage": null,
-"chosen_option": null,
-"note": null,
-"lane": "realestate",
-"lane_name": "Dubai & GCC real estate brokerage decision makers",
-"intent": "buyer",
-"priority": 9.0,
-"author_name": "Azim Tukaev",
-"author_headline": "Founder of Dana · Personal AI assistant for life in the UAE",
-"author_url": "https://www.linkedin.com/in/azim-tukaev-a716a1418?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAGotPrUBjUvLSwKd-cQpeeqkv76JbytagDY",
-"post_url": "https://www.linkedin.com/posts/azim-tukaev-a716a1418_how-my-ai-found-real-estate-buyers-overnight-activity-7524502945233616896-Qg9V",
-"post_text": "Did a small test with Dana yesterday.\n\nWe don't do real estate. We have no listings at all. I just turned on customer search and let Dana watch public Telegram groups in Dubai overnight.\n\nIn the morning she had found two real buyers on her own.\n\nOne wanted a ready studio in Dubai South for investment, budget around 450k AED.\nThe other wanted a 1+study in Sobha Hartland, budget 1.2M, and his client was ready to close right after the viewing.\n\nI didn't tell her who to message. She wrote to them first, asked about the budget, whether it's for living or investment, rented or empty. Both of them sent their WhatsApp numbers and asked for options. For each one she made a lead card with the budget and the next step.\n\nSince we had nothing to offer, I passed both leads to a broker friend and sent him the whole chat so he knew exactly where things stood.\n\nHonestly this surprised me a bit. Finding a real buyer and getting him to talk is the hardest part of sales, and here it happened while I was sleeping.\n\nIf you have an agency in the UAE and want to try this with your own listings, send me a message. Happy to show how it works.\n\nNames and numbers in the screenshots are hidden.\n\n#AI #RealEstate #Dubai #PropTech",
-"posted_at": "2026-11-06T16:08:20.648000+00:00",
-"likes": 0,
-"comments": 0,
-"why": "AI builder testing Telegram lead generation for UAE real estate. Perfect alignment to jump in with speed-to-lead and CRM automation angles.",
-"best_angle": "missing_step",
-"options": [
-{
-"angle": "sharp_question",
-"text": "Passing the whole chat history to your broker friend is smart. Once those WhatsApp numbers were handed over, how quickly did he reach out to them?"
-},
-{
-"angle": "field_detail",
-"text": "Having Dana draft the lead card with budget and intent before handing over is a clean touch. The real challenge comes when 20 of those land in a morning. Does Dana push structured fields straight into a CRM, or is it still a manual handoff to the broker?"
-},
-{
-"angle": "pushback",
-"text": "Getting buyers to drop their WhatsApp numbers in Telegram overnight is impressive, but automated outreach in public groups can get messy quickly if scaled. Are you planning to cap how many groups Dana scans, or filter out spam accounts before she messages them?"
-}
-],
-"my_comment": null
-},
-{
-"id": 295,
-"created_at": "2026-11-06T20:48:41.924875+00:00",
-"acted_at": null,
-"status": "sent",
-"stage": null,
-"chosen_option": null,
-"note": null,
-"lane": "prospects",
-"lane_name": "Dream prospects",
-"intent": "prospect",
-"priority": 9.2,
-"author_name": "Vitaliy Gyrin",
-"author_headline": "Founder & CEO ADONIS Medical Group | Founder A.EggBank & Vitality Biotech | MD | IVF & Reproductive Tech | Global Egg Donor Bank | Life Sciences Investor | 25y Healthcare",
-"author_url": "https://www.linkedin.com/in/vitaliygyrin?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAShKSMBk1aY0cCfbIipEbRGlcJa4mCvs3c",
-"post_url": "https://www.linkedin.com/posts/vitaliygyrin_should-a-good-doctor-understand-the-economics-activity-7524461138881863680-JBn8",
-"post_text": "Should a good doctor understand the economics of medicine? 💬\n\nI think so. Resources are always limited: a doctor's time, equipment, the work of the team, the patient's money. Clinical decisions have economic consequences, even when we don't talk about them.\n\nKnowing the cost of an examination, understanding how busy a room is, or following the financial results of your own department is normal. It helps a doctor see beyond a single appointment and use resources more responsibly.\n\nThere is a clear line: the profitability of a procedure cannot be a reason to prescribe it. If a patient doesn't need an examination, a free machine or an unmet financial plan doesn't make it necessary.\n\nResponsibility also lies with owners and management. We cannot demand well-grounded prescriptions from a doctor and then judge them only by how much money they brought in. The incentive system has to match the principles we declare.\n\nA doctor should understand how the clinic earns, and the patient should be sure that a prescription was made because they need it. Combining these two is the job of leadership.\n\nHow do you keep incentives in line with the principles your clinic declares?\n\n#healthcareleadership #healthcaremanagement #medicalethics #healthcareeconomics #ADONIS",
-"posted_at": "2026-11-06T13:22:13.237000+00:00",
-"likes": 1,
-"comments": 0,
-"why": "Medical group CEO discussing clinic economics and resource allocation.",
-"best_angle": "pushback",
-"options": [
-{
-"angle": "sharp_question",
-"text": "Measuring a doctor by how much money they brought in almost guarantees clinical decisions get compromised. Vitaliy, do your department heads track administrative hours lost alongside room utilization?"
-},
-{
-"angle": "field_detail",
-"text": "When I mapped a distributor's workflow supplying 50+ clinics, the biggest resource leak wasn't equipment downtime: it was staff placing 20 to 30 internal calls every time an item went out of stock. When basic coordination eats up that much time, judging doctors on revenue misses where the actual operational cost lives."
-},
-{
-"angle": "pushback",
-"text": "Expecting doctors to keep department financial results in mind while treating patients feels like a risky overlap. If the goal is grounded prescriptions, shouldn't doctors focus purely on patient care while leadership manages room utilization in the background?"
-}
-],
-"my_comment": null
-},
-{
-"id": 294,
-"created_at": "2026-11-06T20:48:22.078704+00:00",
-"acted_at": null,
-"status": "sent",
-"stage": null,
-"chosen_option": null,
-"note": null,
-"lane": "prospects",
-"lane_name": "Dream prospects",
-"intent": "prospect",
-"priority": 10.0,
-"author_name": "James H Sahota",
-"author_headline": "Dubai property for investors in the UK, Europe, North America & Australia | Residential + Grade A commercial | 20+ years, my own money in the market | I’ll tell you what not to buy",
-"author_url": "https://www.linkedin.com/in/jamessahota?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAgCbZQBJDi1DIv0asOCtY2x7t6dnNTWBd8",
-"post_url": "https://www.linkedin.com/posts/jamessahota_dubairealestate-realestateleadership-businesslessons-activity-7524494255201861633-MW8_",
-"post_text": "Weeks of work. An AED 20 million deal. Lost.\n\nEven after years in real estate, losing a deal like that still hurts.\n\nMy wife noticed it immediately. I usually need about 24 hours to process the disappointment.\n\nBut she offered a different perspective:\n\"Maybe that deal wasn't meant for you. Maybe you were being protected from something you couldn't see.\"\n\nInitially, I struggled to see it that way.\n\nThen I watched how things unfolded. The buyer walked away, forfeited his deposit and decided he wouldn't be returning to Dubai or Abu Dhabi. The agent who expected to close the transaction lost it too.\n\nIt reinforced an important lesson about business:\nNot every opportunity is a good opportunity, and not every lost deal is a failure.\n\nSometimes we become so focused on securing the transaction that we forget to consider what might happen after the signature.\n\nExperience isn't just about learning how to win deals. It's also about recognising when walking away, or losing an opportunity, might be the better outcome.\n\n💬 What's the biggest deal you've ever lost, and how did things turn out in the end?\n\n🎥 We discuss this in the latest full episode on YouTube. Link in bio.\n\n#DubaiRealEstate #RealEstateLeadership #BusinessLessons #PropertyInvestment #Entrepreneurship",
-"posted_at": "2026-11-06T15:33:48.783000+00:00",
-"likes": 0,
-"comments": 1,
-"why": "Dubai real estate leader discussing a lost deal. Good target buyer, reflective post.",
-"best_angle": "field_detail",
-"options": [
-{
-"angle": "field_detail",
-"text": "Forfeiting a deposit and walking away from Dubai altogether usually means something massive was breaking down on their end. Closing that AED 20 million deal could have meant months of post-signature fires."
-},
-{
-"angle": "make_concrete",
-"text": "Forfeiting a deposit and exiting the market shows how fast a buyer's situation can flip. In ops, the hardest client to handle is usually the one you had to strain to close. Walking away early often saves a team from months of post-signature chaos."
-},
-{
-"angle": "sharp_question",
-"text": "Looking back at that AED 20 million deal, were there subtle warning signs during the early conversations, or did everything look completely solid right up until the deposit was forfeited?"
-}
-],
-"my_comment": null
-},
-{
-"id": 293,
-"created_at": "2026-11-06T20:47:22.256926+00:00",
-"acted_at": null,
-"status": "sent",
-"stage": null,
-"chosen_option": null,
-"note": null,
-"lane": "realestate",
-"lane_name": "Dubai & GCC real estate brokerage decision makers",
-"intent": "buyer",
-"priority": 10.0,
-"author_name": "Mourad Mrad",
-"author_headline": "Founder & Managing Director, HLG Real Estate | AED 400M+ in property sales | Off-Plan · Luxury · Investment | Serving investors across the GCC, Europe, Asia & Africa",
-"author_url": "https://www.linkedin.com/in/mourad-mrad?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAABYIEAoB0lAIAwuPk4W-i9idbihMrBK3wwk",
-"post_url": "https://www.linkedin.com/posts/mourad-mrad_were-hiring-at-hlg-real-estate-activity-7524548412135129088-gK5d",
-"post_text": "9 years in Dubai real estate taught me one thing about building a team: hire fewer people, but hire the right ones.\n\nWe're growing HLG Real Estate in Business Bay, and I'm looking for four people:\n\n🔹 A Team Leader for off-plan and secondary who enjoys training agents as much as closing deals\n🔹 Senior Property Consultants who are straight with their clients\n🔹 A Telesales Executive who calls a lead back in minutes, not hours\n🔹 A Videographer & Editor who can shoot, edit, use AI tools, run ads and write in Arabic\n\nEvery role comes with a UAE visa, medical insurance, company leads and direct access to developers.\n\nOne thing I'm firm on: you need real estate experience in the UAE. If you don't have it yet, please don't apply. It saves time for both of us.\n\nSwipe through for the details 👉\n\nSend your CV to info@hlgrealestate.ae with the role in the subject line. And if someone in your network fits, tag them below 👇\n\n#DubaiRealEstate #Hiring #DubaiJobs #RealEstateJobs #HLGRealEstate",
-"posted_at": "2026-11-06T19:09:00.802000+00:00",
-"likes": 1,
-"comments": 0,
-"why": "Real estate MD explicitly hiring a telesales executive who calls leads back in minutes.",
-"best_angle": "field_detail",
-"options": [
-{
-"angle": "field_detail",
-"text": "\"Calls a lead back in minutes, not hours\" is where most real estate deals are won or lost. Are those company leads going straight to their phone the second they submit?"
-},
-{
-"angle": "make_concrete",
-"text": "Holding telesales to a response time of minutes instead of hours changes everything for off-plan. When an international investor submits an enquiry, they usually fill out three other developer forms in the same sitting. The broker who calls first sets the expectation for everyone else."
-},
-{
-"angle": "sharp_question",
-"text": "Calling back in minutes is a sharp standard for daytime leads, Mourad. Are you seeing many off-plan enquiries land outside working hours, or do most still come in during the day?"
-}
-],
-"my_comment": null
-},
-{
-"id": 292,
-"created_at": "2026-11-06T13:19:37.401392+00:00",
-"acted_at": null,
-"status": "sent",
-"stage": null,
-"chosen_option": null,
-"note": null,
-"lane": "realestate",
-"lane_name": "Dubai & GCC real estate brokerage decision makers",
-"intent": "buyer",
-"priority": 7.5,
-"author_name": "Mostafa Karout",
-"author_headline": "Country Manager | Real Estate Sales, Developer Relations & Business Development | Dubai",
-"author_url": "https://www.linkedin.com/in/mostafa-karout?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAABl0xL8Bnzdcg0L1qBgWvd2u97mqCiNC-fI",
-"post_url": "https://www.linkedin.com/posts/mostafa-karout_most-property-conversations-start-with-whats-activity-7524448160589660160-SDsv",
-"post_text": "Most property conversations start with \"What's your budget?\" Ours start with the market. \n\nBefore we recommend anything, we walk every client through the facts: prices, supply, communities and developers, with sources. When clients understand the market, the right decision becomes clear, and they make it with confidence. \n\nThat's what we want FGREALTY UAE to be known for: the people you call for the truth about Dubai real estate.\n\n[Dubai real estate · Real estate leadership · Sales leadership · UAE property market · Real estate data · Building a team in Dubai]",
-"posted_at": "2026-11-06T12:30:38.971000+00:00",
-"likes": 0,
-"comments": 0,
-"why": "Country manager discussing market data and client trust. Potential touchpoint for lead quality discussion.",
-"best_angle": "sharp_question",
-"options": [
-{
-"angle": "sharp_question",
-"text": "Starting with market data over 'what's your budget' is a refreshing shift, Mostafa. Do your advisors share those figures on the initial call, or send a brief beforehand?"
-},
-{
-"angle": "make_concrete",
-"text": "Leading with facts instead of grilling buyers on budget changes the whole dynamic. When I map intake workflows, leads who get actual pricing and supply numbers in their very first interaction stick around much longer than those forced to give a target price upfront."
-},
-{
-"angle": "pushback",
-"text": "Focusing on market facts up front definitely builds trust, but how do you handle buyers anchored to outdated figures? Walking through developer histories and current supply takes real time, so I'm curious if your team filters for buying timeline before diving into the data."
-}
-],
-"my_comment": null
-},
-{
-"id": 291,
-"created_at": "2026-11-06T13:19:23.210106+00:00",
-"acted_at": null,
-"status": "sent",
-"stage": null,
-"chosen_option": null,
-"note": null,
-"lane": "clinics",
-"lane_name": "Clinic & dental owners (UAE, KSA, UK)",
-"intent": "buyer",
-"priority": 7.5,
-"author_name": "Abdul Wajid Ruhi",
-"author_headline": "Founder @Xynetra I help clinics, salons & any business that books time slots and loses money to no-shows, WhatsApp automation that reminds customers, handles replies & refills cancelled slots automatically.",
-"author_url": "https://www.linkedin.com/in/abdulwajidruhi?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAABkmUfwBwWTgkGUK8GhXId6LbQjAHZ2DVIA",
-"post_url": "https://www.linkedin.com/posts/abdulwajidruhi_noshows-clinicmanagement-dubaiclinics-activity-7524350102371676160-WrJX",
-"post_text": "Nobody panics about two no-shows.\n\nTwo empty slots on a Tuesday. The day still feels busy. Everyone moves on.\n\nI spent 4+ years running sales and marketing before I started Xynetra. The lesson I keep coming back to: people act on money, not on percentages.\n\nSo here's a made-up example. Not a client's numbers.\n\n2 no-shows a day at AED 450 a visit is AED 900.\n22 working days later, it's AED 19,800.\n\nNothing dramatic happened on any single day. That's why it survives.\n\nI'm building Xynetra Recovery for exactly this: when a patient cancels on WhatsApp, the slot goes to your waitlist while there's still time to fill it.\n\nClinic owners in Dubai and Abu Dhabi: do you know last month's number, or would you have to go and count?\n\n#NoShows #ClinicManagement #DubaiClinics #Xynetra",
-"posted_at": "2026-11-06T06:01:00.070000+00:00",
-"likes": 3,
-"comments": 0,
-"why": "Direct peer building WhatsApp recovery for clinics. Perfect opening for lead-waste math.",
-"best_angle": "field_detail",
-"options": [
-{
-"angle": "field_detail",
-"text": "Framing it as AED 19,800 a month instead of a daily percentage makes that leak impossible to ignore. How fast do patients on the waitlist usually claim an open slot?"
-},
-{
-"angle": "make_concrete",
-"text": "Those two empty slots on a Tuesday really do hide in plain sight because the day still feels busy. The tricky part with waitlist automation is handling the response timing. If a slot opens up on short notice, sending messages to multiple people at once can cause double bookings. Are you notifying waitlist patients one by one with a response timer, or broadcasting to everyone?"
-},
-{
-"angle": "pushback",
-"text": "The catch with waiting for a patient to cancel on WhatsApp is that many of them just ghost without sending a word. If they don't message to cancel, does the system run an automated confirmation check earlier in the day to catch those empty slots while there's still time?"
-}
-],
-"my_comment": null
-},
-{
-"id": 290,
-"created_at": "2026-11-06T13:16:51.145500+00:00",
-"acted_at": null,
-"status": "sent",
-"stage": null,
-"chosen_option": null,
-"note": null,
-"lane": "realestate",
-"lane_name": "Dubai & GCC real estate brokerage decision makers",
-"intent": "buyer",
-"priority": 7.7,
-"author_name": "Lawrence Allmond",
-"author_headline": "Owner, Real Property Management LLC — 63-door portfolio, Greenville SC | Founder, Upstate AI Works | Helping local businesses put AI to work",
-"author_url": "https://www.linkedin.com/in/lawrence-allmond-56871a449?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAHDEO6AB5Uda4M5UOMS0-1809EWALjOb20o",
-"post_url": "https://www.linkedin.com/posts/lawrence-allmond-56871a449_ai-robotics-smallbusiness-activity-7524437161488740352-4c0y",
-"post_text": "A property manager walks into one of the biggest robotics and AI conferences in the world...\nThat's not the setup to a joke. That's me — IROS 2026, Pittsburgh.\nI run a 63-door property portfolio in Greenville, South Carolina. I also run Upstate AI Works, where we build AI systems for local businesses. So I went to see the frontier up close — the robots, the research, and the people building what's next.\nEven better, I didn't see it alone — my wife Zen and her cousin, in from Dubai, walked it with me. The future's easier to walk into with your people beside you.\nHere's what I came home knowing: this technology doesn't stay in the lab. It shows up as the system that answers your customer's call at 9 PM, books the job, and follows up before your competitor even sees the lead. The businesses that win won't be the ones with the fanciest AI — they'll be the ones whose systems actually do the work.\nI don't sell AI. I build systems that answer, qualify, and book — then I judge them on work booked, not demos watched.\nIf you're building in this space — or you're a local owner who wants to — let's connect. We grow faster together in this new frontier.\n— Lawrence Allmond, Greenville, SC\n#AI #Robotics #SmallBusiness #GreenvilleSC #IROS2026\n📷 Profile banner: \"Liberty Bridge at Falls Park, night\" by Antony-22, via Wikimedia Commons (CC BY-SA 4.0)",
-"posted_at": "2026-11-06T11:46:56.581000+00:00",
-"likes": 1,
-"comments": 0,
-"why": "Peer building AI systems for local businesses and property portfolios. Strong alignment on speed-to-lead and booking.",
-"best_angle": "pushback",
-"options": [
-{
-"angle": "sharp_question",
-"text": "Judging systems on work booked over demos watched is spot on, Lawrence. Are you finding voice agents handle after-hours bookings better than text-based intake?"
-},
-{
-"angle": "field_detail",
-"text": "That focus on systems actually doing the work hits the mark, Lawrence. In the voice agents I build, phone lines regularly mangle names and street addresses, so matching the transcript against a database before committing the booking is where it actually breaks or works."
-},
-{
-"angle": "pushback",
-"text": "I'd push back slightly on that 9 PM call scenario for tenant management, Lawrence. Is the real challenge getting the phone answered at night, or setting rules so routine maintenance requests don't trigger an expensive emergency dispatch?"
-}
-],
-"my_comment": null
-},
-{
-"id": 289,
-"created_at": "2026-11-06T13:16:14.199316+00:00",
-"acted_at": null,
-"status": "sent",
-"stage": null,
-"chosen_option": null,
-"note": null,
-"lane": "clinics",
-"lane_name": "Clinic & dental owners (UAE, KSA, UK)",
-"intent": "buyer",
-"priority": 7.8,
-"author_name": "Brett Armitage",
-"author_headline": "GM @ AM Technology Investments FZCO / Sales & Finance @ YMA (Reforma Health)",
-"author_url": "https://www.linkedin.com/in/brett-armitage-1a0226300?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAEzrY4gBOPFcmmfZ4-NYi7HEKzbPFS4lVhs",
-"post_url": "https://www.linkedin.com/posts/brett-armitage-1a0226300_yma-console-activity-7524105902874882048-pckp",
-"post_text": "2 weeks ago Yma Health launched Yma App🚀 \n\nFor the past two years, they’ve been working closely with clinics. They’ve visited more than 100 in person, asked hundreds of questions, made mistakes and learned how much work happens between a patient’s first message and their visit.\n\nAt the front desk, answering a patient often means checking another system, asking a colleague, finding the previous conversation and remembering to follow up later. All while someone is standing at reception and the phone is ringing.\n\nThey built Yma App to make that work easier. Your team can handle patient conversations in one place, see who’s responsible, and pick up where a colleague left off. Yma AI helps when the team is busy or unavailable. Automations keep follow-ups moving. And with a supported EHR connected, staff can check availability and book a visit without switching systems.\n\nFor clinic managers, it also makes it easier to understand where inquiries are being lost and what needs to change.\n\nThey’ve spent almost six months bringing this version together. Seeing clinic teams try it, recognize their own daily challenges, and get excited about what they can do with it has made that work worth it.\n\nYou can check it here: https://lnkd.in/dfcYxwaS\n\nTagging in some clinics that may find it useful\n\nSeven Dental Center, Hikma Medical Center, Hikma Medical center- HMC, SEHA Tawam Hospital, Magnum Clinic, Ayurmana Ayurveda and Panchakarma Center, Al Noor Group Of Clinics, Al Noor Polyclinic, Al Noo",
-"posted_at": "2026-11-05T13:50:38.373000+00:00",
-"likes": 10,
-"comments": 2,
-"why": "Tags major UAE clinics on lead-to-booking friction. Great target audience reach and relevant topic.",
-"best_angle": "field_detail",
-"options": [
-{
-"angle": "field_detail",
-"text": "That moment when the phone rings while someone is standing at reception is where most leads get dropped. How are clinic teams handling the after-hours calls right now?"
-},
-{
-"angle": "make_concrete",
-"text": "Showing where inquiries get lost is huge. Most clinic reports only capture patients who booked, never the ones who called, got put on hold, and moved on. Once you multiply missed calls by average consult value, that leak usually dwarfs any ad budget."
-},
-{
-"angle": "sharp_question",
-"text": "Connecting straight to the EHR without making staff switch screens is usually the trickiest part. Are bookings written directly into the live calendar, or held in a queue for the team to verify?"
-}
-],
-"my_comment": null
-},
-{
-"id": 288,
-"created_at": "2026-11-06T13:16:02.277414+00:00",
-"acted_at": null,
-"status": "sent",
-"stage": null,
-"chosen_option": null,
-"note": null,
-"lane": "realestate",
-"lane_name": "Dubai & GCC real estate brokerage decision makers",
-"intent": "buyer",
-"priority": 7.9,
-"author_name": "Oliver Hall",
-"author_headline": "Private Real Estate Advisor, Dubai | Prime & Ultra-Prime Property for UHNWIs, Family Offices & Global Investors | Discreet, Data-Led Acquisitions | OH-Property.com",
-"author_url": "https://www.linkedin.com/in/oliver-hall-9a5a6212a?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAB_WEQ0B4-Ip9nt_mhKuDARzQzEXPlyk2qw",
-"post_url": "https://www.linkedin.com/posts/oliver-hall-9a5a6212a_rockafella-activity-7524203284845322241-PZQf",
-"post_text": "A New York legacy arrives on Sheikh Zayed Road.\n\nChristian A. Rocketeller Business Tower, by LMD, is the first building anywhere to carry the Christian A.\n\nRockefeller name. It rises 400 metres and 87 floors, with\n332 Grade A offices ranging from 1,077 sq ft suites to full-floor headquarters.\n\nWhy it stands out:\n• Front row of Sheikh Zayed Road, between DIFC, Downtown and Business Bay\n\n• Real Grade A, with five levels of hotel-style amenities: spa, padel, infinity pools and a Level 87 sky lounge and business club\n\n• From AED 4,000 to 4,600 per sq ft, which is at or below many unbranded new-build offices in Dubai\n\n• 50/50 payment plan, with half due only at handover in Q2 2031\n\n• Bulk discounts available on two floors or more\nGrade A office occupancy in Dubai is around 95% (Cushman & Wakefield), and prime districts have almost no space available. \n\nA globally recognised name, in the city's tightest office market, at unbranded prices.\nI only put forward developers I've vetted in person. \n\nIf you're a family office or investor looking at Dubai commercial property, message me for the full investor deck, floor plans and availability.\n\n+971 58 579 4739 \noliver@oh-property.com\n#Dubai #DubaiRealEstate #CommercialProperty #OffPlan #SheikhZayedRoad #GradeA #FamilyOffice\n#Investment #Rocketeller",
-"posted_at": "2026-11-05T20:17:36.044000+00:00",
-"likes": 0,
-"comments": 0,
-"why": "Prime Dubai commercial real estate advisor post. Good target profile, but pure property listing.",
-"best_angle": "field_detail",
-"options": [
-{
-"angle": "sharp_question",
-"text": "With handover out in Q2 2031, are the family offices you're speaking with looking at this for yield at completion or securing corporate HQ space early?"
-},
-{
-"angle": "field_detail",
-"text": "That AED 4,000 to 4,600 per sq ft positioning on Sheikh Zayed Road is interesting against unbranded space. For bulk buyers taking two or more floors, does the discount structure tilt it more toward institutional yields or private wealth?"
-},
-{
-"angle": "make_concrete",
-"text": "That 95% occupancy stat shows how tight Dubai Grade A is right now, but a 6-year runway to 2031 is long for corporate occupiers. Are buyers mostly locking in the 50/50 structure to hold the equity upside, or planning to occupy?"
-}
-],
-"my_comment": null
-},
-{
-"id": 287,
-"created_at": "2026-11-06T13:15:37.228886+00:00",
-"acted_at": null,
-"status": "sent",
-"stage": null,
-"chosen_option": null,
-"note": null,
-"lane": "clinics",
-"lane_name": "Clinic & dental owners (UAE, KSA, UK)",
-"intent": "buyer",
-"priority": 8.1,
-"author_name": "Tohraan khan",
-"author_headline": "Founder, Triaxon - AI-native operations for Gulf businesses · CS, BITS Pilani Dubai",
-"author_url": "https://www.linkedin.com/in/tohraan-khan-5b592636b?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAFvLqdkBXyEZ8_8-2j64M6WD1e8GHzB7Eqs",
-"post_url": "https://www.linkedin.com/posts/tohraan-khan-5b592636b_cleveland-clinic-abu-dhabi-just-launched-activity-7524441127375204354-pnbZ",
-"post_text": "Cleveland Clinic Abu Dhabi just launched CellTolerance®.\n\nIt is the first hospital in the MENA region to offer the programme.\n\nAdvanced clinical capabilities in the UAE are moving fast.\n\nYet most clinic operations still run on manual follow-ups.\n\nWhen specialized treatments launch, patient inquiry volume rises instantly.\n\nIf the first response takes hours, the patient books elsewhere.\n\nTechnology adoption happens in two places at once.\n\nClinical innovation in the treatment room.\n\nOperational speed at the front desk.\n\nOne without the other leaves revenue on the table.",
-"posted_at": "2026-11-06T12:02:42.122000+00:00",
-"likes": 0,
-"comments": 0,
-"why": "Founder talking directly about clinic operational speed and patient inquiry leakage.",
-"best_angle": "pushback",
-"options": [
-{
-"angle": "field_detail",
-"text": "When specialized treatments launch, front desks usually get hit with the same five questions. Are clinics routing those to dedicated lines or standard WhatsApp?"
-},
-{
-"angle": "pushback",
-"text": "I'd push back slightly on putting this entirely on front desk speed. Often the front desk responds fast, but can't confirm eligibility or treatment details without checking with a specialist first. Tohraan, are you finding the delay is initial response time, or the back-and-forth needed to qualify the patient?"
-}
-],
-"my_comment": null
-},
-{
-"id": 286,
-"created_at": "2026-11-06T13:14:49.998214+00:00",
-"acted_at": null,
-"status": "sent",
-"stage": null,
-"chosen_option": null,
-"note": null,
-"lane": "realestate",
-"lane_name": "Dubai & GCC real estate brokerage decision makers",
-"intent": "buyer",
-"priority": 8.2,
-"author_name": "Krisphet Soponvanichakul",
-"author_headline": "Private Wealth Advisor | Senior Sales Professional | Transitioning to Dubai Real Estate | Looking for Brokerage Partner | Ready to Relocate",
-"author_url": "https://www.linkedin.com/in/krisphet-soponvanichakul-547bb3268?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAEGsVkcBGHgibJ782jRWXlgUG_z5zvor2DY",
-"post_url": "https://www.linkedin.com/posts/krisphet-soponvanichakul-547bb3268_dubairealestate-wealthadvisory-hnwi-activity-7524124387688669184-Np-F",
-"post_text": "In real estate, 99% of the market asks: \"What do we buy?\" The 1% ask: \"How do we exit?\"\n\nBrokerage is built on the thrill of the acquisition. The entire industry is designed to celebrate the close. But from customer sidem, especially for HNW families and global capital entering Dubai, the transaction isn't the finish line. It’s merely the starting point.\n\nThis is the foundation of the GET phase.\n\nTrue wealth advisory doesn't just chase market momentum. It engineers acquisition with purpose. It is about identifying assets that possess structural market immunity.\n\nBefore a single contract is signed, the strategy must account for;\n\nBuilt-in exit liquidity: How easily can this asset be unwound in a shifting market?\n\nCapital realignment: Does this asset serve the broader portfolio strategy?\n\nExecution certainty: Securing the asset with absolute discretion and zero operational friction.\n\nCustomers at this level don't just buy the market. They buy the strategy.\n\nI am Mastering the 'Get' phase which is the baseline for any successful firms and individuals. But the future belongs to those who understand what comes next.\n\nTomorrow, I will break down Phase 2: KEEP.\n\nI am currently evaluating platforms and aligning with visionary firms in Dubai to build and integrate this exact HNW-focused ecosystem. If your firm is ready to move beyond just the transaction, my DM is open. Let's talk.\n\n#DubaiRealEstate #WealthAdvisory #HNWI",
-"posted_at": "2026-11-05T15:04:05.496000+00:00",
-"likes": 0,
-"comments": 0,
-"why": "HNW wealth advisor in real estate discussing client retention and exit strategy. Good fit.",
-"best_angle": "field_detail",
-"options": [
-{
-"angle": "sharp_question",
-"text": "Treating the transaction as the starting point instead of the finish line changes the whole approach. What does that KEEP phase look like in practice right after closing?"
-},
-{
-"angle": "field_detail",
-"text": "That point on zero operational friction is usually where manual client updates break down. In the outbound system I run for my own agency, keeping follow-ups threaded with full context is what prevents clients from feeling like they have to repeat themselves."
-},
-{
-"angle": "pushback",
-"text": "I agree exit liquidity is crucial, Krisphet, but I'd push back on operational friction being purely a strategy problem. Most firms struggle with client retention simply because portfolio updates end up buried in WhatsApp chats instead of a proper system."
-}
-],
-"my_comment": null
-},
-{
-"id": 285,
-"created_at": "2026-11-06T13:14:16.475027+00:00",
-"acted_at": null,
-"status": "sent",
-"stage": null,
-"chosen_option": null,
-"note": null,
-"lane": "clinics",
-"lane_name": "Clinic & dental owners (UAE, KSA, UK)",
-"intent": "buyer",
-"priority": 8.3,
-"author_name": "Aashish Sharma",
-"author_headline": "Business Development Manager at Adyep - Healthcare Marketing Experts",
-"author_url": "https://www.linkedin.com/in/aashish-sharma-business-development-manager?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAACBqjBsBcJPvbPXpxoUsZpd_O9D3KWUKQ7M",
-"post_url": "https://www.linkedin.com/posts/aashish-sharma-business-development-manager_dubaihealthcare-uaehealthcare-healthcaremarketing-activity-7524357540642480128-u4Cv",
-"post_text": "Dubai added another hospital to its pipeline this week. The bigger question is what it means for everyone already operating here.\n\nThe facts:\n\nAster DM Healthcare and MENASCO will develop Medcare Royal Hills, an AED 350 million, 144-bed hospital in Dubai Studio City, expected to open by 2029 (Gulf News, 5 Nov 2026).\n\nIt forms part of Aster’s commitment to invest more than AED 1 billion in the UAE over five years.\n\nDubai already had 5,931 licensed health facilities in H1 2026, up 7% year on year (Dubai Health Authority figures).\n\nMy read, and it is an opinion: capital keeps arriving because investors expect demand to keep growing. But more supply also means more choice for patients, and more choice changes behavior. Patients compare before they call.\n\nFor clinic owners and hospital leaders, that moves where growth is won. Much of it is decided before the first visit:\n– being easy to find for the services you are licensed to provide\n– booking that works the first time, on a phone\n– clear answers on insurance before the appointment\n– a reputation built on genuine patient reviews\n\nNone of this needs a new building. It needs operations and systems that hold up as the market gets busier.\n\nSo I’d like to hear from Dubai’s healthcare leaders: as capacity grows, what will most decide which provider a patient chooses? Vote below, and if your answer is “it depends,\" tell me what.\n\n#DubaiHealthcare #UAEHealthcare #HealthcareMarketing #AsterDMHealthcare #MENASCO #DubaiStudioCity",
-"posted_at": "2026-11-06T06:30:33.492000+00:00",
-"likes": 2,
-"comments": 4,
-"why": "Discusses Dubai healthcare growth and booking friction. Great alignment with speed-to-lead and clinic ops.",
-"best_angle": "pushback",
-"options": [
-{
-"angle": "sharp_question",
-"text": "That note on booking working the first time on a phone is key. Are most Dubai clinics losing patients to unanswered calls after hours, or to insurance back-and-forth?"
-},
-{
-"angle": "field_detail",
-"text": "You hit on something critical with phone booking working the first time. In the voice agents I build, most dropped bookings happen when speech-to-text mishears a patient's name on a noisy line or when the call lands after the desk closes. Engineering the fallback path for phone intake makes or breaks it."
-},
-{
-"angle": "pushback",
-"text": "Aashish, I'd push back slightly on reviews being the main driver over insurance clarity. A patient might see great ratings, but if the front desk takes two hours to confirm coverage over WhatsApp, they just call the next clinic on the list."
-}
-],
-"my_comment": null
-},
-{
-"id": 284,
-"created_at": "2026-11-06T13:13:54.608132+00:00",
-"acted_at": null,
-"status": "sent",
-"stage": null,
-"chosen_option": null,
-"note": null,
-"lane": "realestate",
-"lane_name": "Dubai & GCC real estate brokerage decision makers",
-"intent": "buyer",
-"priority": 8.3,
-"author_name": "Naveed Khan",
-"author_headline": "Senior Property Consultant at Black Arrow Real Estate | International City, Dubai Specialist | Helping Buyers, Sellers & Landlords | Since 2011",
-"author_url": "https://www.linkedin.com/in/naveed-khan-dubai?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAh9JcoBT7I6O5jhC9WXG2MLfkhGIWURcOg",
-"post_url": "https://www.linkedin.com/posts/naveed-khan-dubai_dubaipropertymanagement-uklandlords-dubairealestate-activity-7524197087282933760-fzJ9",
-"post_text": "A relaxed landlord is a landlord who knows their property is in safe hands.\nAt Black Arrow Real Estate, we understand that owning property in Dubai should be a rewarding investment, not a constant source of stress.\nWith 20 years of experience in Dubai’s property market, our team helps landlords manage their investments with confidence.\nFrom finding reliable tenants and handling maintenance to managing day-to-day property matters, we aim to make property ownership as hassle-free as possible.\nWhether you live in Dubai or overseas, your property deserves professional attention.\nLet us handle the property, while you enjoy the peace of mind.\n📞 Get in touch with Black Arrow Real Estate.\n🌐 https://lnkd.in/eRKnmYck\nNaveed Khan\nBlack Arrow Real Estate\n#BlackArrowRealEstate #DubaiPropertyManagement #DubaiLandlords #PropertyInvestment #DubaiRealEstate #InternationalCity #UKLandlords",
-"posted_at": "2026-11-05T19:52:58.430000+00:00",
-"likes": 1,
-"comments": 0,
-"why": "Dubai property management post about landlord peace of mind. Touches operational stress and client handling.",
-"best_angle": "make_concrete",
-"options": [
-{
-"angle": "sharp_question",
-"text": "For overseas landlords, time zones are usually the biggest headache. How do you handle urgent maintenance calls when the owner is 5 hours behind?"
-},
-{
-"angle": "field_detail",
-"text": "That focus on overseas landlords is where property management gets tested. Most of the stress comes from non-stop WhatsApp messages over minor repair approvals. Setting clear rules so the owner only gets called for major fixes is what actually gives them peace of mind."
-},
-{
-"angle": "missing_step",
-"text": "Finding tenants is straightforward, but day-to-day maintenance handling is usually where landlord peace of mind breaks. Do you assign a single point of contact for tenant emergencies, or does everything route through a group chat?"
-}
-],
-"my_comment": null
-},
-{
-"id": 283,
-"created_at": "2026-11-06T13:13:29.130985+00:00",
-"acted_at": null,
-"status": "sent",
-"stage": null,
-"chosen_option": null,
-"note": null,
-"lane": "realestate",
-"lane_name": "Dubai & GCC real estate brokerage decision makers",
-"intent": "buyer",
-"priority": 8.4,
-"author_name": "James Doherty",
-"author_headline": "🏠 Property Investment Advisor ★ Luxury Realtor ⭐️Property Investor 📈★ Property Entrepreneur 🇬🇧 ★ Rental Management 🏘️ ★ Serviced Accommodation 🏢★ Portfolio Building🏗️ ★ Business Owner🧑🏾‍💻 ★",
-"author_url": "https://www.linkedin.com/in/jamesdohertypropertyservices?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAjfrSsBXRkYMa7NVSr9dxp_P3F4SzZMlaA",
-"post_url": "https://www.linkedin.com/posts/jamesdohertypropertyservices_sold-damachills2-dubairealestate-activity-7524150789137907712-Q-NG",
-"post_text": "SOLD | CAMELIA VILLAS, DAMAC HILLS 2 🏡🔑\nWhite & Co Real Estate LLC \n\nThe right buyer, the right timing, and the right relationship.\n\nAfter struggling to secure the right offer, the property was taken off the market. But I stayed in touch, continued sharing honest market updates, and kept the relationship alive.\n\nWhen my colleague @webberadam introduced a private client searching for their first home in Dubai, everything aligned. Through great teamwork, we successfully completed the sale of this 3-bedroom villa for AED 1,650,000. 🤝\n\nGrateful to the seller for their trust, Adam for the collaboration, and both parties for allowing us to be part of this important milestone.\n\nAbove all, thank God for the opportunity and guidance. 🙏\n\nRelationships first. Patience always. Teamwork makes it happen.\n\nThinking of selling in Dubai? 📩 DM me.\n\nJames Doherty | White & Co Real Estate\nAl Furjan & Off-Plan Specialist\n\n#sold #damachills2 #dubairealestate #whiteandco #realestatesuccess",
-"posted_at": "2026-11-05T16:49:00.092000+00:00",
-"likes": 1,
-"comments": 0,
-"why": "Dubai real estate broker celebrating a villa sale after persistence. Perfect target buyer for speed-to-lead and CRM automation.",
-"best_angle": "missing_step",
-"options": [
-{
-"angle": "field_detail",
-"text": "That period right after a property gets taken off the market is usually where leads vanish. Congrats on keeping the line open and closing the Damac Hills 2 villa, James."
-},
-{
-"angle": "make_concrete",
-"text": "Staying in touch after a listing goes off-market is tough to scale. In the outbound system I run for my own agency, threading follow-ups into the original email conversation was what kept long-term check-ins from feeling cold."
-},
-{
-"angle": "sharp_question",
-"text": "Congrats on the AED 1,650,000 sale, James. When Adam brought that private client, was matching them to an off-market villa down to individual memory, or do you guys keep off-market stock in a shared system?"
-}
-],
-"my_comment": null
-},
-{
-"id": 282,
-"created_at": "2026-11-06T13:13:15.344626+00:00",
-"acted_at": null,
-"status": "sent",
-"stage": null,
-"chosen_option": null,
-"note": null,
-"lane": "realestate",
-"lane_name": "Dubai & GCC real estate brokerage decision makers",
-"intent": "buyer",
-"priority": 8.4,
-"author_name": "Faisal Khwaja",
-"author_headline": "Managing Director, FML Real Estate | Dubai Property Investment for UK & Pakistani Investors | Off-Plan, Ready & Commercial",
-"author_url": "https://www.linkedin.com/in/faisal-khwaja-realtor?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAcuvo0BKSN82iLougIZMSlXQE4pz0_oAbg",
-"post_url": "https://www.linkedin.com/posts/faisal-khwaja-realtor_businessbay-dubaiproperty-dubairealestate-activity-7524446071444459520-7yFs",
-"post_text": "Business Bay is where our Dubai office sits, so I watch the register there closely. This is what actually traded last quarter.\n\nQ3 2026, from the Dubai Land Department via FORRSA:\n• 1,295 sales, worth AED 4.50bn\n• Median sale: AED 1.80m\n• Median AED 2,137 per sq ft, against AED 1,690 for Dubai as a whole\n• Only 35% off-plan, against 68% citywide\n\nTwo things jump out. You pay roughly a 26% premium per square foot to be central. And most of what sold was ready stock, which is exactly what a UK buyer using a mortgage usually needs.\n\nIs that central premium worth it for you, or would you buy further out and take the space? If further out, tell me where.\n\nWhatsApp +44 7984 183358\nSource: FORRSA, Dubai Property Market Report Q3 2026 (DLD sale transactions; mortgages and gifts excluded) — https://lnkd.in/efbuZ5Cf\n\n#BusinessBay #DubaiProperty #DubaiRealEstate",
-"posted_at": "2026-11-06T12:22:20.880000+00:00",
-"likes": 0,
-"comments": 0,
-"why": "Managing Director sharing precise DLD data for Business Bay. Good fit, but lacks an immediate automation or lead-waste hook.",
-"best_angle": "sharp_question",
-"options": [
-{
-"angle": "sharp_question",
-"text": "That 35% off-plan figure for Business Bay stands out against 68% citywide. Are UK buyers driving most of those ready transactions, Faisal?"
-},
-{
-"angle": "field_detail",
-"text": "A 26% premium per square foot makes sense for central ready stock, but mortgage timelines can be tricky. Are sellers in Business Bay holding out for overseas buyers, or taking local cash offers first?"
-},
-{
-"angle": "pushback",
-"text": "Only 35% off-plan in Business Bay shows a huge split from the rest of the market. For UK buyers you work with, is that ready push mainly about immediate yield?"
-}
-],
-"my_comment": null
-},
-{
-"id": 281,
-"created_at": "2026-11-06T13:12:48.973304+00:00",
-"acted_at": null,
-"status": "sent",
-"stage": null,
-"chosen_option": null,
-"note": null,
-"lane": "clinics",
-"lane_name": "Clinic & dental owners (UAE, KSA, UK)",
-"intent": "buyer",
-"priority": 8.7,
-"author_name": "Ikram Boumediene",
-"author_headline": "Fix what’s costing your clinic patients and see why nearby competitors are winning | Dubai Clinic Competitive Intelligence | 10K+ clinics & 10M+ patient reviews analyzed | Founder @ ScoutLabs.io | Co-Founder @ Claunic",
-"author_url": "https://www.linkedin.com/in/ikrambm?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAF3mfQUBx8ImJ-S-6shyJykhWerlFd9u3OU",
-"post_url": "https://www.linkedin.com/posts/ikrambm_as-clinic-owner-your-biggest-competitor-activity-7524403093581537280-Ked-",
-"post_text": "As clinic owner, your biggest competitor is the one patients trust more for a specific treatment \nOr the one with clearer proof \nOr the one that makes the booking decision easier.\n\nThis is why I wouldn't benchmark a clinic against random businesses in the same area.\nI'd look at the clinics competing for the same patient needs.\nThen compare the signals patients can actually see.\nThat's what our free ScoutLabs Competitor Snapshot is designed to do.\nOne page.\nYour clinic against a relevant nearby benchmark and the Dubai category benchmark.\nOne strength to protect.\nOne gap worth investigating.\nOne opportunity.\nOne action to consider first.\nNo 50-page presentation.\nJust a clearer starting point.\nIf you run a Dubai clinic, DM me \"SNAPSHOT\" with your clinic name.\nI'll check whether we have enough data to prepare your comparison.",
-"posted_at": "2026-11-06T09:31:34.159000+00:00",
-"likes": 0,
-"comments": 0,
-"why": "Competitor founder targeting Dubai clinic owners on trust and booking friction.",
-"best_angle": "sharp_question",
-"options": [
-{
-"angle": "sharp_question",
-"text": "That line on making the booking decision easier is key. Does the snapshot look at response speed when a patient actually reaches out, or strictly public profile data?"
-},
-{
-"angle": "make_concrete",
-"text": "Making the booking decision easier is where patients actually drop off. At 11 PM with severe tooth pain, I called 5 clinics: 3 didn't answer, 1 played opening hours, 1 was Arabic-only. The 6th answered and got the appointment."
-},
-{
-"angle": "pushback",
-"text": "Focusing on visible signals like reviews makes sense for trust, but isn't the real leak what happens after they click? A clinic can look great online and still lose patients if a WhatsApp enquiry sits unread for two hours."
-}
-],
-"my_comment": null
-},
-{
-"id": 280,
-"created_at": "2026-11-06T13:12:14.330767+00:00",
-"acted_at": null,
-"status": "sent",
-"stage": null,
-"chosen_option": null,
-"note": null,
-"lane": "realestate",
-"lane_name": "Dubai & GCC real estate brokerage decision makers",
-"intent": "buyer",
-"priority": 9.4,
-"author_name": "Selma MOULOUDJ",
-"author_headline": "Leading Salesforce’s Real Estate Business in the UAE | Helping developers & brokers scale with AI | Ex-Meta",
-"author_url": "https://www.linkedin.com/in/selma-mouloudj?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAA22otgBmdZrMCRbdh84JBteCCFC3MBhPw0",
-"post_url": "https://www.linkedin.com/posts/selma-mouloudj_barnesdubai-dubairealestate-customerrelationships-activity-7524438232105848832-w7lK",
-"post_text": "From Arabian Estates to BARNES Dubai: this is bigger than a rebrand.\n\nA local Dubai brokerage is stepping into a global luxury network.\n\nI met with Rebecca Hughes and Danial Mokhtari to learn what that next chapter looks like.\n\nHere’s what BARNES Dubai helps clients do:\n\n→ Buy a home, second residence or investment property\n→ Sell or rent property across Dubai\n→ Explore off-plan and commercial opportunities\n\nThe team’s ambition is to grow further into the luxury and ultra-luxury market, while extending its reach across the UAE, Saudi Arabia, Qatar and Oman.\n\nBut the part I find most interesting goes beyond property.\n\nDanial has spoken about the opportunity to keep building client relationships after a deal closes. Because the best real estate experience isn’t just about finding the right property. It’s about understanding what the client wants next.\n\nArabian Estates built the foundation. BARNES brings a new network to build on.\n\nThank you, Rebecca, Danial & Chelly for welcoming me \n\n#BARNESDubai #DubaiRealEstate #CustomerRelationships #Salesforce",
-"posted_at": "2026-11-06T11:51:11.836000+00:00",
-"likes": 21,
-"comments": 1,
-"why": "Mentions post-close client relationships and scaling brokerage operations. Good fit for CRM and lead-waste angles.",
-"best_angle": "missing_step",
-"options": [
-{
-"angle": "sharp_question",
-"text": "Danial's focus on post-close relationships is rare in Dubai. Most brokerages go quiet the second the deal closes. Are they structuring those touchpoints or leaving it to agents?"
-},
-{
-"angle": "field_detail",
-"text": "Building client relationships after the deal closes is where most brokerages slip up. Usually that history ends up buried in an agent's WhatsApp rather than a CRM. If BARNES can keep those buyer preferences structured as they scale into Saudi, that will be a huge differentiator."
-},
-{
-"angle": "missing_step",
-"text": "Expanding reach across Saudi, Qatar, and Oman is exciting, but cross-border client handovers are notorious for leaking deals. When a Dubai investor decides to buy in Riyadh 6 months later, how does the team ensure the relationship stays with the primary advisor while keeping regional teams aligned?"
-}
-],
-"my_comment": null
-},
-{
-"id": 279,
-"created_at": "2026-11-06T13:11:50.095203+00:00",
-"acted_at": null,
-"status": "sent",
-"stage": null,
-"chosen_option": null,
-"note": null,
-"lane": "realestate",
-"lane_name": "Dubai & GCC real estate brokerage decision makers",
-"intent": "buyer",
-"priority": 9.4,
-"author_name": "Sharka Slavickova",
-"author_headline": "Head of HR & Recruitment at DG Capital Real Estate Broker LLC",
-"author_url": "https://www.linkedin.com/in/sharka-slavickova-600164351?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAFfEIGABZXW_YFu_sA6xjfB2USAUT4vaYDs",
-"post_url": "https://www.linkedin.com/posts/sharka-slavickova-600164351_hiring-agent-why-activity-7524442739917246464-BYax",
-"post_text": "“Four companies in two years? That's a red flag.” 🚩\n\nThat's what came up during a conversation with an HR professional in Dubai's real estate industry.\n\nAnd honestly, I understood her concern.\n\nWhy invest in #hiring, training and supporting someone who might leave in three months?\nFair point.\nBut here's what got me thinking.\n\nWe're quick to count how many companies an #agent has left. But how often do we ask \n#WHY?\n\nMaybe the promised #leads never came.\nMaybe the #training was just a PowerPoint on Day 1.\nMaybe the #commissionstructure sounded better during the #interview.\n\nOr maybe the agent simply didn't put in enough effort.\n\nBecause let's be fair, not every #resignation is the company's fault. And not every #job change is the agent's fault.\n\nDubai's real estate industry moves fast. But somewhere between ambitious agents and companies looking for consistent performers, expectations aren't always matching reality.\n\nA #CV can show you someone's #employment history.\nIt can't always tell you their side of the story.\n\nSo here's a question for my real estate network:\nAre we facing a job-hopping problem, a lack-of-support problem, or a hiring-expectations problem?\n\nIf you're an agent looking for the right environment, or a company struggling to find the right talent, my DMs are open, and you can also email me at talen@dgcapital.ae\n\n\n#DubaiRealEstate #RealEstateRecruitment #Hiring #RealEstateAgents #TalentRetention #DubaiGlobalCapital",
-"posted_at": "2026-11-06T12:09:06.582000+00:00",
-"likes": 0,
-"comments": 0,
-"why": "Head of HR at a real estate firm discussing agent turnover, missing leads, and broken promises. Prime opening for lead-waste math.",
-"best_angle": "missing_step",
-"options": [
-{
-"angle": "make_concrete",
-"text": "That line about promised leads never arriving is spot on. Usually those leads actually came in, but sat untouched in a WhatsApp group until the buyer called another agency."
-},
-{
-"angle": "missing_step",
-"text": "That point about promised leads hits home, Sharka. Often the leads arrive, but response times lag. Missing just 3 calls a day with a 30% booking rate bleeds massive revenue over a year. The gap usually happens between the enquiry landing and the first callback."
-},
-{
-"angle": "sharp_question",
-"text": "You asked if this is a support problem or a hiring problem. When agents say leads were poor, do you usually track how fast those incoming enquiries were followed up, or just the total count delivered?"
-}
-],
-"my_comment": null
-},
-{
-"id": 278,
-"created_at": "2026-11-06T13:03:22.735911+00:00",
-"acted_at": null,
-"status": "sent",
-"stage": null,
-"chosen_option": null,
-"note": null,
-"lane": "clinics",
-"lane_name": "Clinic & dental owners (UAE, KSA, UK)",
-"intent": "buyer",
-"priority": 10.0,
-"author_name": "Charlotte Low",
-"author_headline": "Chief Operating Officer at Colosseum Dental",
-"author_url": "https://www.linkedin.com/in/charlotte-low-4492ba112?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAABwqOPkBfGU_c4XrPITIT5bi8PRA8_OSLLM",
-"post_url": "https://www.linkedin.com/posts/charlotte-low-4492ba112_weve-acquired-a-dental-hospital-and-activity-7524447095253131264-3BQv",
-"post_text": "We’ve acquired a dental hospital 🙌😅 and a well established orthodontic practice. Over the last year, we’ve welcomed several fantastic practices into our group, growing slowly to make sure we scale the right way. \n\nIt’s been a balancing act at different times of the day, reviewing leases in the car between meetings, approving SPAs on the move and making decisions during conference breakouts. M&A really doesn’t sleep and this one tested our appetite to commit to a huge opportunity. \n\nEvery acquisition brings its own challenges and lessons, but the consistency comes from incredible teams working behind the scenes on the due diligence. I’m hugely grateful to our M&A team Sarah Taylor and Andrew Murphy-Fuller. They keep me grounded with their direct comments (‘we’ve reached the limit, let’s call it a day’ ‘you’ve asked me this twice, the answer is still the same’ 😅) There’s a real humility in working with people who challenge you, keep you on your toes and never let you down. 💛\n\nThank you to our solicitors and accountants Mark Soboljew, Aaron Smith, Mandy Holdcroft and Elsie Menelaou Vavouli, who put up with the questions, ideas and the hospital clinic nuances that must have tested them the most!\n\nIf you are looking for a general anaesthetic referral clinic, let me know, I know just the team within Colosseum Dental UK Ltd, patients visit the clinic from all over the country! Dr Farzeela Rupani and I have already scrubbed in to observe how professional the GA set up really is 🙌 loo",
-"posted_at": "2026-11-06T12:26:24.975000+00:00",
-"likes": 7,
-"comments": 2,
-"why": "COO of Colosseum Dental announcing clinic acquisitions. High fit for dental/clinic automation and receptionists.",
-"best_angle": "field_detail",
-"options": [
-{
-"angle": "sharp_question",
-"text": "Reviewing leases in the car is about as real as M&A gets. When you bring new practices into the group, do you keep their existing front-desk intake systems or standardise them right away?"
-},
-{
-"angle": "field_detail",
-"text": "Welcoming new practices into the group usually exposes how differently each front desk handles after-hours calls. When I had severe tooth pain at 11 PM, I called 5 clinics: 3 didn't answer, 2 had voicemails, and only the 6th picked up and got the booking. Getting every acquired clinic onto the same intake standard must be a massive job."
-},
-{
-"angle": "missing_step",
-"text": "Patients traveling nationwide for the GA clinic is impressive. The tricky part with out-of-town referrals is usually speed: if an enquiry sits unanswered overnight, they start calling other clinics closer to home. Did you have to change their patient triage process when you took over?"
-}
-],
-"my_comment": null
-},
-{
 "id": 82,
 "created_at": "2026-10-12T12:47:37.388482+00:00",
 "acted_at": "2026-10-12T12:47:37.389617+00:00",
@@ -7504,6 +6630,14 @@
 ],
 "usage": [
 {
+"day": "2026-12-07",
+"posts_scraped": 199,
+"cards_sent": 7,
+"llm_input_tokens": 74519,
+"llm_output_tokens": 31782,
+"llm_cost_usd": 0.0
+},
+{
 "day": "2026-12-06",
 "posts_scraped": 357,
 "cards_sent": 17,
@@ -7734,17 +6868,9 @@
 "llm_input_tokens": 81995,
 "llm_output_tokens": 27739,
 "llm_cost_usd": 0.0
-},
-{
-"day": "2026-10-06",
-"posts_scraped": 69,
-"cards_sent": 11,
-"llm_input_tokens": 75607,
-"llm_output_tokens": 30695,
-"llm_cost_usd": 0.0
 }
 ],
-"apify_month_usd": 1.46,
+"apify_month_usd": 1.86,
 "apify_month_cap_usd": 5.0,
 "learned": 256,
 "metrics": {},

@@ -1,7 +1,121 @@
 {
-"generated_at": "2026-12-16T01:39:26.908404+00:00",
+"generated_at": "2026-12-16T16:33:29.616568+00:00",
 "actions_applied": 277,
 "cards": [
+{
+"id": 566,
+"created_at": "2026-12-16T16:33:28.954664+00:00",
+"acted_at": null,
+"status": "sent",
+"stage": null,
+"chosen_option": null,
+"note": null,
+"lane": "clinics",
+"lane_name": "Clinic & dental owners (UAE, KSA, UK)",
+"intent": "buyer",
+"priority": 6.0,
+"author_name": "KAUSAR M",
+"author_headline": "Google Ads Specialist | E-commerce & Local Services | Search, Shopping & Performance Max | GA4/GTM Tracking",
+"author_url": "https://www.linkedin.com/in/kausargads?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAGeOlsoB_aJs3Fg-fk3DGyNWc-2F62muGLA",
+"post_url": "https://www.linkedin.com/posts/kausargads_googleads-ppc-leadgeneration-activity-7538254456036012032-zkuq",
+"post_text": "14 days. £275. 11 Valid Lead\n\nA UK client of mine started December with one simple goal: more enquiries without burning money.\n\nHere is what the last 14 days looked like:\n✅ 11 conversions\n✅ 5 lead form submissions\n✅ £25.03 cost per conversion\n✅ Total spend only £275\n\nNo huge budget. No magic tricks. Just the basics done properly:\n🔹 Tight keyword targeting so we only pay for people who are actually looking\n🔹 Negative keywords added every few days to cut wasted clicks\n🔹 Ad copy that speaks to what the customer needs right now\n🔹 Proper conversion tracking so every decision is based on real data\n\nA lot of business owners think Google Ads only works with big budgets. It does not. It works when the account is set up right and someone keeps an eye on it every day.\n\nIf you run a dental clinic, spa, salon or healthcare business and your ads are spending money without bringing calls or bookings, send me a message. I will take a look at your account for free and tell you honestly what I would change.\n\n WhatsApp: https://lnkd.in/gDFRWqkj\n\n\n#GoogleAds #PPC #LeadGeneration #DentalMarketing #SpaMarketing #HealthcareMarketing #DigitalMarketing #SmallBusiness",
+"posted_at": "2026-12-14T14:51:56.314000+00:00",
+"likes": 0,
+"comments": 0,
+"why": "Google Ads case study for UK local services. Good opening to discuss lead waste and speed-to-lead.",
+"best_angle": "pushback",
+"options": [
+{
+"angle": "sharp_question",
+"text": "Getting 11 conversions for £275 is a clean start, Kausar. Out of those 5 lead forms, how fast were they called back?"
+},
+{
+"angle": "make_concrete",
+"text": "5 lead form submissions out of 11 conversions is a clear win, Kausar. The edge case I see with clinics is what happens after the click. If those form submissions sit unread in an inbox overnight, the ad did its job but the booking still gets lost."
+},
+{
+"angle": "pushback",
+"text": "Tight keyword targeting to keep total spend at £275 is solid account hygiene. My pushback for clinic owners is that a £25.03 conversion cost only matters if the front desk picks up the phone. A form fill isn't a patient until someone confirms the slot."
+}
+],
+"my_comment": null
+},
+{
+"id": 565,
+"created_at": "2026-12-16T16:31:28.780223+00:00",
+"acted_at": null,
+"status": "sent",
+"stage": null,
+"chosen_option": null,
+"note": null,
+"lane": "clinics",
+"lane_name": "Clinic & dental owners (UAE, KSA, UK)",
+"intent": "buyer",
+"priority": 6.0,
+"author_name": "Mohammad Ramadan",
+"author_headline": "Founder, Nexus Synergy Advisory | The Pet-Care Industry Specialists | Operations, Multi-Site Growth & Integration for Pet Care and Veterinary | 20+ Years as a Saudi-Based Multi-Site Operator",
+"author_url": "https://www.linkedin.com/in/mohammad-ramadan-608316227?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADjSUOgB4mFLC_e4gxL1PqLMIg-r7hZ42rY",
+"post_url": "https://www.linkedin.com/posts/mohammad-ramadan-608316227_petcare-veterinary-saudiarabia-activity-7538077395761692672-EOey",
+"post_text": "In the UK, a first vet consultation now costs 9.5% more than in 2024. Inflation over the same two years was 7.7%.\n\nThe figures come from Digital Practice, which tracked prices at 1,003 practices.\nNine in ten raised consult and surgery prices.\nHealth plans moved the other way. They rose 2.6%, and a third of practices cut them.\n\nThe lesson for clinic owners is simple.\nOwners judge a clinic by the price they can see.\nThey rarely see what sits behind it: the vets, the equipment, the medicines, the rent.\n\nAt Pets Oasis, we learned to explain the price before the treatment, not after it: what the visit includes, and what may come next.\n\nSaudi Arabia is not the UK. But our market keeps growing, and owners compare more every year. Clinics that publish clear prices and offer simple care plans will keep their clients' trust. Better to do it now, by choice, than later because a regulator asks.\n\nClinic owners: do your clients know your prices before they walk in?\n\n#PetCare #Veterinary #SaudiArabia #ClinicManagement #Operations",
+"posted_at": "2026-12-14T03:08:21.855000+00:00",
+"likes": 2,
+"comments": 2,
+"why": "Experienced regional veterinary operator talking about pricing transparency and trust.",
+"best_angle": "field_detail",
+"options": [
+{
+"angle": "make_concrete",
+"text": "Explaining the price before the visit is huge, but most clinics hide it behind 'it depends' when someone asks on WhatsApp. Giving even a simple range upfront keeps the lead."
+},
+{
+"angle": "field_detail",
+"text": "Your point about KSA owners comparing prices hits home. In the voice agents I build for clinics, 'how much is the consult' is almost always the first question callers ask. Dodging it on the phone usually means they call the next clinic."
+},
+{
+"angle": "sharp_question",
+"text": "You mentioned explaining what may come next before treatment starts at Pets Oasis. How do your front desk teams handle estimating costs when the initial consult uncovers unexpected lab work or surgery?"
+}
+],
+"my_comment": null
+},
+{
+"id": 564,
+"created_at": "2026-12-16T16:19:31.165945+00:00",
+"acted_at": null,
+"status": "sent",
+"stage": null,
+"chosen_option": null,
+"note": null,
+"lane": "smb_owners",
+"lane_name": "GCC SMB founders & GMs (service businesses)",
+"intent": "buyer",
+"priority": 6.1,
+"author_name": "Hemant Katyal",
+"author_headline": "Helping founders set up UAE companies that are ready for banking, not just licensing | Ex-UAE banker | Founder @ DhanGuard | Author, Just Start | Proud BNI Member - Dubai",
+"author_url": "https://www.linkedin.com/in/hemantkatyal1?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAA6rZtwBYIEbDuSBAkVzHkMGSI-cF31VKOc",
+"post_url": "https://www.linkedin.com/posts/activity-7537865681749356544-mYTN",
+"post_text": "Ziina زينة launched in 2020 so that \"anyone could start getting paid in minutes.\" Now it has raised $52 million to offer what small businesses usually ask a bank for: accounts and credit.\n\nThe Series B, announced on 30 November, was co-led by Altos Ventures and Spice Expeditions, LP. Long Journey Venture Studios joined, and existing investors including Y Combinator and MEVP came back. Ziina has now raised $82 million in total.\n\nSince its $22 million Series A in September 2024, Ziina says its annual recurring revenue has grown 18 times and its payment volume 17 times. It now processes more than $2 billion a year for over 1 million users, 290,000 of them business owners.\n\nIn 2024, Ziina said it wanted to grow from a payment platform into an end-to-end financial services provider. Its Central Bank of the UAE licences show how far it has come:\n\n→ Stored Value Facility, June 2024, for its digital wallet.\n\n→ Exchange Business Category IV, August 2026, for international transfers.\n\n→ Retail Payment Services Category III, October 2026, for payment links, QR payments, Tap to Pay and its online gateway.\n\nThe new money goes into virtual IBANs and multi-currency accounts, business credit for SMEs, and investments and remittances for consumers. Ziina hasn't given a launch date for any of them.\n\nCo-founder and CEO Faisal Toukan says small businesses make up 95% of UAE companies and are still \"underserved by their banks.\"\n\nI spent my banking years on the other side of that desk. When a smal",
+"posted_at": "2026-12-13T13:07:05.301000+00:00",
+"likes": 7,
+"comments": 1,
+"why": "Discusses Ziina's expansion into SMB accounts and credit. Good discussion starter on payment data vs accounting data.",
+"best_angle": "pushback",
+"options": [
+{
+"angle": "make_concrete",
+"text": "Incoming payments don't prove profit, like you said. Top-line tap volume tells you cash came in, but it says nothing about whether the owner can cover payroll next week."
+},
+{
+"angle": "field_detail",
+"text": "On your question about app sales versus audited accounts: in a prediction challenge I entered for L&T Finance, 43% of the farmers had no credit bureau record. Daily sales data helps when audited books just don't exist for micro-businesses. But like you said, volume isn't profit. Without the expense side, an app is basically underwriting with one eye closed."
+},
+{
+"angle": "sharp_question",
+"text": "If Ziina goes the bank partner route to avoid balance sheet risk, won't that credit committee just demand the same audited books you used to ask for anyway, Hemant?"
+}
+],
+"my_comment": null
+},
 {
 "id": 563,
 "created_at": "2026-12-16T01:39:26.254546+00:00",
@@ -5538,9 +5652,9 @@
 {
 "day": "2026-12-16",
 "posts_scraped": 148,
-"cards_sent": 15,
-"llm_input_tokens": 180851,
-"llm_output_tokens": 85077,
+"cards_sent": 18,
+"llm_input_tokens": 223010,
+"llm_output_tokens": 109628,
 "llm_cost_usd": 0.0
 },
 {
